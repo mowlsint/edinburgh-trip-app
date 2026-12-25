@@ -59,9 +59,23 @@ function overlaps(a,b){return a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y
 function drawMap(c){
   const layer=$("map-"+c.id).querySelector(".map-overlay");layer.setAttribute("viewBox","0 0 "+c.width+" "+c.height);layer.setAttribute("preserveAspectRatio","none");layer.replaceChildren();
   const cur=current();
-  const points=cur.map(p=>({p,pt:mapPoint(p,c)})).filter(a=>inside(a.pt,c));
+  const allPoints=cur.map(p=>({p,pt:mapPoint(p,c)})).filter(a=>inside(a.pt,c));
   const hotel={id:"hotel",code:"H0",name:"Dorstan House",quality:state.config.hotel.quality,...state.config.hotel};
-  const hp=mapPoint(hotel,c);if(inside(hp,c))points.unshift({p:hotel,pt:hp});
+  const hp=mapPoint(hotel,c);if(inside(hp,c))allPoints.unshift({p:hotel,pt:hp});
+  // On the walking overview, avoid repeating large badges for places already
+  // labelled in an enlarged map. The actual geographic anchors stay visible.
+  // The hotel is deliberately labelled on every map that contains it.
+  const detailMaps=state.config.maps.filter(d=>d.id!=="U");
+  const overviewOnlyDot=a=>c.id==="U"&&a.p.code!=="H0"&&detailMaps.some(d=>inside(mapPoint(a.p,d),d));
+  const smallPoints=allPoints.filter(overviewOnlyDot);
+  const points=allPoints.filter(a=>!overviewOnlyDot(a));
+  const detailDots=svg("g",{"aria-label":"Orte mit Kennung in den Detailkarten"});
+  for(const {p,pt} of smallPoints){
+    const col=category(p.code).color,approx=p.quality==="approximate";
+    const dot=svg("circle",{cx:pt.x,cy:pt.y,r:approx?2.05:1.75,fill:approx?"#fff":col,stroke:approx?col:"#fff","stroke-width":approx?".8":".55","data-overview-dot":p.code,"data-id":p.id});
+    dot.append(svg("title",{},p.code+" "+p.name+" (Kennung in D1/D2)"+(approx?" · Lage ungefähr":"")));
+    detailDots.append(dot);
+  }
   // Detail frames on overview: thin distinctive outline, not blocking street names.
   if(c.id==="U"){
     for(const d of state.config.maps.filter(d=>d.id!=="U")){
@@ -81,7 +95,9 @@ function drawMap(c){
   points.sort((a,b)=>(a.p.code==="H0"?-1:b.p.code==="H0"?1:dens(b)-dens(a))||sortCode(a.p,b.p));
   const arranged=[];
   for(const {p,pt} of points){
-    const w=p.code==="H0"?33:Math.max(28,16+p.code.length*5.4),h=19;
+    const compact=c.id==="U"&&p.code!=="H0";
+    const w=p.code==="H0"?33:compact?Math.max(23,12+p.code.length*4.8):Math.max(28,16+p.code.length*5.4),h=compact?15:19;
+    const font=compact?10.7:13;
     let best=null,bestCost=Infinity;
     // actual point always unchanged; displace the label only.
     for(const radius of [10,17,26,38,53,70,90,120,155,205,260,330]){
@@ -89,7 +105,7 @@ function drawMap(c){
         const r=deg*Math.PI/180;const box={x:pt.x+Math.cos(r)*radius-w/2,y:pt.y+Math.sin(r)*radius-h/2,w,h};
         if(box.x<13||box.y<15||box.x+w>c.width-13||box.y+h>c.height-15||taken.some(a=>overlaps(box,a)))continue;
         // Don't position a label over any true location or over a leader endpoint.
-        if(points.some(q=>q.p.id!==p.id&&overlaps(box,{x:q.pt.x-3,y:q.pt.y-3,w:6,h:6})))continue;
+        if(allPoints.some(q=>q.p.id!==p.id&&overlaps(box,{x:q.pt.x-3,y:q.pt.y-3,w:6,h:6})))continue;
         const cx=box.x+w/2,cy=box.y+h/2;
         let crossing=0;
         for(const a of arranged){
@@ -105,7 +121,7 @@ function drawMap(c){
     // A dense cluster may need a distant empty label slot. Never overlap labels.
     if(!best){
       for(let y=16;y<c.height-h-15&&!best;y+=h+2)for(let x=14;x<c.width-w-13;x+=w+2){
-        const b={x,y,w,h};if(!taken.some(a=>overlaps(b,a))&&!points.some(q=>overlaps(b,{x:q.pt.x-3,y:q.pt.y-3,w:6,h:6}))){best=b;break;}
+        const b={x,y,w,h};if(!taken.some(a=>overlaps(b,a))&&!allPoints.some(q=>overlaps(b,{x:q.pt.x-3,y:q.pt.y-3,w:6,h:6}))){best=b;break;}
       }
     }
     if(!best)throw new Error("Keine freie Kennung für "+p.code+" auf "+c.id+". Bitte Auswahl verkleinern.");
@@ -113,12 +129,12 @@ function drawMap(c){
     taken.push({x:best.x-1,y:best.y-1,w:best.w+2,h:best.h+2});arranged.push({box:best,pt});
     const ax=Math.max(best.x,Math.min(best.x+best.w,pt.x)),ay=Math.max(best.y,Math.min(best.y+best.h,pt.y));
     lines.append(svg("line",{x1:pt.x,y1:pt.y,x2:ax,y2:ay,stroke:"#fff","stroke-width":"2.8"}),svg("line",{x1:pt.x,y1:pt.y,x2:ax,y2:ay,stroke:col,"stroke-width":"1.2"}));
-    dots.append(svg("circle",{cx:pt.x,cy:pt.y,r:p.code==="H0"?4.4:2.9,fill:p.quality==="approximate"?"#fff":col,stroke:p.quality==="approximate"?col:"#fff","stroke-width":"1.5"}));
+    dots.append(svg("circle",{cx:pt.x,cy:pt.y,r:p.code==="H0"?4.4:compact?2.5:2.9,fill:p.quality==="approximate"?"#fff":col,stroke:p.quality==="approximate"?col:"#fff","stroke-width":"1.5"}));
     const g=svg("g",{"data-code":p.code,"data-id":p.id});g.append(svg("title",{},p.code+" "+p.name+(p.quality==="approximate"?" (ungefähre Lage)":"")));
-    g.append(svg("rect",{x:best.x,y:best.y,width:best.w,height:best.h,rx:3.1,fill:p.code==="H0"?"#173f43":"#fffef7",stroke:col,"stroke-width":p.code==="H0"?1.8:1.55,"stroke-dasharray":p.quality==="approximate"?"3 2":"none"}));
-    g.append(svg("text",{x:best.x+best.w/2,y:best.y+best.h/2+0.5,"font-family":"Arial,sans-serif","font-size":13,"font-weight":"bold","text-anchor":"middle","dominant-baseline":"central",fill:p.code==="H0"?"#fff":"#1d2c31"},p.code));labels.append(g);
+    g.append(svg("rect",{x:best.x,y:best.y,width:best.w,height:best.h,rx:3.1,fill:p.code==="H0"?"#173f43":"#fffef7",stroke:col,"stroke-width":p.code==="H0"?1.8:compact?1.2:1.55,"stroke-dasharray":p.quality==="approximate"?"3 2":"none"}));
+    g.append(svg("text",{x:best.x+best.w/2,y:best.y+best.h/2+0.5,"font-family":"Arial,sans-serif","font-size":font,"font-weight":"bold","text-anchor":"middle","dominant-baseline":"central",fill:p.code==="H0"?"#fff":"#1d2c31"},p.code));labels.append(g);
   }
-  layer.append(lines,dots,labels);
+  layer.append(detailDots,lines,dots,labels);
   const nx=c.width-26,ny=18;
   layer.append(svg("rect",{x:nx-17,y:4,width:34,height:46,rx:3,fill:"#fffef7",opacity:".94",stroke:"#687c7e","stroke-width":".7"}),
     svg("text",{x:nx,y:15,"font-family":"Arial,sans-serif","font-size":"12","font-weight":"bold","text-anchor":"middle",fill:"#172d35"},"N"),
@@ -144,9 +160,9 @@ function directoryEntry(p){
   const e=node("article",{class:"entry","data-code":p.code});
   const t=node("div",{class:"entry-title"}),badge=node("span",{class:"entry-code"},p.code);
   badge.style.color=category(p.code).color;t.append(badge,node("span",{class:"entry-name"},p.name));e.append(t);
-  const refs=mapRefs(p); // prefer each available enlarged map, plus overview
+  const refs=mapRefs(p); // lead with the enlarged map bearing the actual badge
   const best=refs.filter(r=>r.startsWith("D")).slice(0,1);
-  const ref=refs.filter(r=>r.startsWith("Ü")).concat(best.length?best:refs.filter(r=>r.startsWith("D")).slice(0,1)).join(" · ");
+  const ref=best.concat(refs.filter(r=>r.startsWith("Ü"))).join(" · ");
   const where=node("div",{class:"entry-line entry-where"});
   where.append(node("strong",{class:"entry-ref"},ref+(p.quality==="approximate"?" ○":"")+" · "),document.createTextNode(abbrev(shortAddress(p),80)));e.append(where);
   const h=compactHours(p),pr=abbrev(price(p),38);

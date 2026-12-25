@@ -6,13 +6,13 @@
   <meta name="theme-color" content="#193a3e">
   <title>Edinburgh · Taschenstadtplan</title>
   <link rel="stylesheet" href="print-guide.css?v=1.0">
-  <script defer src="print-guide.js?v=1.0"></script>
+  <script defer src="print-guide.js?v=1.1"></script>
 </head>
 <body>
   <header class="toolbar no-print">
     <div><a class="back" href="index.html">← Trip Navigator</a><h1>Taschenstadtplan</h1><p>19.–21. Februar 2027 · A3 hoch · beidseitig</p></div>
     <div class="toolbar-actions">
-      <a id="defaultPdf" class="button secondary" href="print-maps/Edinburgh-Taschenstadtplan-A3.pdf" download>Standard-PDF</a>
+      <a id="defaultPdf" class="button secondary" href="print-maps/Edinburgh-Taschenstadtplan-A3.pdf?v=1.1" download>Standard-PDF</a>
       <button id="printBtn" disabled>Drucken / PDF speichern</button>
     </div>
   </header>
@@ -39,8 +39,8 @@
               <div><span class="overline">TASCHENSTADTPLAN · 1 / 2</span><h2>EDINBURGH <span>19–21 FEB 2027</span></h2></div>
               <div class="head-meta"><b>Dorstan House · H0</b><span>7 Priestfield Road · EH16 5HJ</span><span id="frontCount">72 Orte</span></div>
             </header>
-            <div class="map-title"><b>Ü · Übersicht</b><span>ca. 1 : 16 850 · D1 und D2: Detailkarten</span></div>
-            <div class="map-frame overview" id="map-U"><img alt="Übersichtsplan Edinburgh" class="base-map"><svg class="map-overlay" xmlns="http://www.w3.org/2000/svg" aria-label="Nummerierte Ortsmarkierungen"></svg></div>
+            <div class="map-title"><b>Ü · Übersicht / Fußwege</b><span>ca. 1 : 16 850 · In D1/D2 nur Punkte; Kennungen in den Detailkarten</span></div>
+            <div class="map-frame overview" id="map-U"><img alt="Übersichtsplan Edinburgh" class="base-map"><svg class="map-overlay" xmlns="http://www.w3.org/2000/svg" aria-label="Ortsmarkierungen; detailliert kartierte Orte als kleine Punkte"></svg></div>
             <div class="map-foot"><span>■ Haltestelle · gestrichelt: Fuß-/Radweg · ○ ungefähre Lage · ● benannter / exakter Punkt</span><span>Karte: Stand 20.12.2026</span></div>
           </div>
           <div class="half detail-half">
@@ -55,7 +55,7 @@
         <section class="sheet back-sheet" id="back" aria-label="Rückseite – Ortsverzeichnis">
           <header class="directory-header">
             <div><span class="overline">TASCHENSTADTPLAN · 2 / 2</span><h2>ORTSVERZEICHNIS</h2></div>
-            <div><b id="backCount"></b><span>Ü = Übersicht · D1 / D2 = Detailkarten</span><span>○ Lage ungefähr · ! Öffnung prüfen</span></div>
+            <div><b id="backCount"></b><span>Ü = Übersicht · D1/D2 = Kennungen in Detailkarten</span><span>○ Lage ungefähr · ! Öffnung prüfen</span></div>
           </header>
           <div class="directory-panels" id="directoryPanels"></div>
           <footer class="directory-footer">
