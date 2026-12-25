@@ -1,13 +1,13 @@
 {
   "meta": {
-    "title": "Edinburgh Reise-App Masterdaten v1.2",
+    "title": "Edinburgh Reise-App Masterdaten v1.2.1",
     "created_on": "2026-08-08",
     "purpose": "Research dataset for later HTML map/list app",
-    "poi_count": 118,
+    "poi_count": 121,
     "category_counts": {
-      "pub": 17,
+      "pub": 19,
       "whisky_bar": 2,
-      "cafe": 12,
+      "cafe": 13,
       "restaurant": 8,
       "cemetery": 8,
       "church": 8,
@@ -22,7 +22,7 @@
       "experience": 6
     },
     "important_notes": [
-      "Opening hours are a 2026 snapshot and must be refreshed before travel in Feb-Apr 2027.",
+      "Opening hours are snapshots from 2026; breakfast additions checked 2026-12-25. Refresh before travel 19–21 February 2027.",
       "crowd_estimate is a planning estimate, not live occupancy or Google Popular Times.",
       "event_spike flags venues whose crowd profile can change dramatically on match/event days.",
       "Most POIs are address_ready rather than fully geocoded; addresses are suitable for a dedicated geocoding pass before app build.",
@@ -38,21 +38,22 @@
     ],
     "geodata_source": "Open Postcode Geo Scotland (GetTheData; derived from ONS Postcode Directory), postcode centroid where exact POI coordinates unavailable.",
     "geodata_source_url": "https://www.getthedata.com/open-postcode-geo-scotland",
-    "geocoded_count": 97,
+    "geocoded_count": 121,
     "geocode_status_counts": {
       "exact": 3,
-      "postcode_centroid": 92,
-      "representative_point": 1,
-      "official_map_point": 1
+      "postcode_centroid": 94,
+      "representative_point": 2,
+      "official_map_point": 1,
+      "verified_address_point": 21
     },
-    "version": "1.2",
+    "version": "1.2.1",
     "whimsical_layer_added": true,
     "whimsical_research_source": "https://everyoneshouldliveabroad.com/witchy-edinburgh/",
     "links_note": "Every POI has a links array. Verified direct official/info links are used where checked; otherwise the app provides targeted search fallbacks rather than inventing URLs.",
     "all_category_membership_counts": {
-      "pub": 17,
+      "pub": 19,
       "whisky_bar": 2,
-      "cafe": 12,
+      "cafe": 13,
       "restaurant": 8,
       "cemetery": 8,
       "whimsical": 34,
@@ -67,7 +68,17 @@
       "tour": 5,
       "experience": 6
     },
-    "whimsical_count": 34
+    "whimsical_count": 34,
+    "updated_on": "2026-12-25",
+    "trip_dates": {
+      "status": "planned",
+      "outbound_ferry": "2027-02-18",
+      "edinburgh_arrival": "2027-02-19",
+      "edinburgh_departure": "2027-02-21",
+      "return_ferry": "2027-02-21",
+      "return_arrival": "2027-02-22",
+      "nights": 2
+    }
   },
   "pois": [
     {
@@ -1727,15 +1738,15 @@
     },
     {
       "id": "snax_cafe_west_register_street",
-      "name": "Snax Cafe - West Register Street",
+      "name": "Snax Cafe – New Town",
       "primary_category": "cafe",
-      "address": "15-17 W Register St, Edinburgh EH2 2AA",
+      "address": "15 West Register Street, Edinburgh EH2 2AA",
       "postcode": "EH2 2AA",
       "lat": 55.953754,
       "lon": -3.190849,
       "geocode_status": "postcode_centroid",
-      "hours_snapshot": "Mon-Fri 07-15; Sat/Sun 07:30-14",
-      "hours_verified_on": "2026-08-07",
+      "hours_snapshot": "Mo–Fr 07:00–15:00 · Sa/So 07:30–14:00",
+      "hours_verified_on": "2026-12-25",
       "hours_recheck_for_2027": true,
       "price_level": "£",
       "entry_or_experience_price": "",
@@ -1764,12 +1775,13 @@
         "breakfast",
         "rolls",
         "budget",
-        "quick_lunch"
+        "quick_lunch",
+        "cooked_breakfast"
       ],
-      "notes": "",
-      "source_url": null,
-      "source_note": "Current business/venue listing checked 2026-08-07",
-      "map_search_url": "https://www.google.com/maps/search/?api=1&query=Snax%20Cafe%20-%20West%20Register%20Street%2015-17%20W%20Register%20St%2C%20Edinburgh%20EH2%202AA",
+      "notes": "Nahe Waverley und Princes Street. Ganztägig warmes Frühstück, auch vegetarisch/vegan. Klassisch £6.00–6.20, Bigger £7.80–9.00, Biggest £9.80–10.40 (Menüstand 2026, filialabhängig).",
+      "source_url": "https://www.snaxcafe.com/contact",
+      "source_note": "Öffnungszeiten, Anschrift und Menü auf Betreiberseite geprüft 2026-12-25; Kartenmarker PLZ-Mittelpunkt.",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=Snax%20Cafe%20%E2%80%93%20New%20Town%2015%20West%20Register%20Street%2C%20Edinburgh%20EH2%202AA",
       "categories": [
         "cafe"
       ],
@@ -1780,25 +1792,25 @@
       "dark_score_0_5": 0,
       "links": [
         {
-          "type": "map",
-          "label": "Karte",
-          "url": "https://www.google.com/maps/search/?api=1&query=Snax%20Cafe%20-%20West%20Register%20Street%2015-17%20W%20Register%20St%2C%20Edinburgh%20EH2%202AA",
+          "type": "homepage",
+          "label": "Standorte / Öffnungszeiten",
+          "url": "https://www.snaxcafe.com/contact",
           "verified": true
         },
         {
-          "type": "search",
-          "label": "Offizielle Seite suchen",
-          "url": "https://www.google.com/search?q=Snax+Cafe+-+West+Register+Street+Edinburgh+official",
-          "verified": false,
-          "note": "Search fallback; direct official URL not yet verified."
+          "type": "menu",
+          "label": "Frühstücksmenü",
+          "url": "https://www.snaxcafe.com/menu",
+          "verified": true
         },
         {
-          "type": "menu_search",
-          "label": "Menü suchen",
-          "url": "https://www.google.com/search?q=Snax+Cafe+-+West+Register+Street+Edinburgh+menu",
-          "verified": false
+          "type": "map",
+          "label": "Karte / genaue Adresse",
+          "url": "https://www.google.com/maps/search/?api=1&query=Snax%20Cafe%20%E2%80%93%20New%20Town%2015%20West%20Register%20Street%2C%20Edinburgh%20EH2%202AA",
+          "verified": true
         }
-      ]
+      ],
+      "breakfast_price": "£6–10.40"
     },
     {
       "id": "union_of_genius",
@@ -8989,6 +9001,247 @@
           "verified": false
         }
       ]
+    },
+    {
+      "id": "the_booking_office_wetherspoon",
+      "name": "The Booking Office (Wetherspoon)",
+      "primary_category": "pub",
+      "address": "17 Waverley Bridge, Edinburgh EH1 1BQ",
+      "postcode": "EH1 1BQ",
+      "lat": 55.952622,
+      "lon": -3.19131,
+      "geocode_status": "postcode_centroid",
+      "hours_snapshot": "Täglich 07:00–01:00 · Frühstück bis 12:00 (Zeiten vor Besuch prüfen)",
+      "hours_verified_on": "2026-12-25",
+      "hours_recheck_for_2027": true,
+      "price_level": "£",
+      "entry_or_experience_price": "",
+      "breakfast_price": "ca. £4.29–7.89",
+      "food_available": true,
+      "whisky_score_0_5": 0,
+      "typical_visit_minutes": 45,
+      "indoor": true,
+      "outdoor": false,
+      "rain_option": true,
+      "historic_score_0_5": 4,
+      "creepy_score_0_5": 0,
+      "quiet_score_0_5": 0,
+      "tourist_score_0_5": 3,
+      "landscape_score_0_5": 0,
+      "feb_mar_fit_0_5": 5,
+      "reservation": "not_required",
+      "crowd_estimate": {},
+      "crowd_confidence": "unknown",
+      "event_spike": [],
+      "tags": [
+        "breakfast",
+        "budget",
+        "wetherspoon",
+        "cooked_breakfast"
+      ],
+      "notes": "Direkt an Waverley Station, historisches Bahnhofsgebäude. Warmes Scottish Breakfast: klein £4.29, regulär £6.29, groß £7.89 (Richtwerte aus Dezember 2026, keine Preisgarantie). Pub öffnet 07:00; tatsächlichen Frühstücksbeginn im Lokal prüfen. Kartenmarker auf PLZ-Mittelpunkt; Navigation nutzt die Adresse.",
+      "source_url": "https://www.jdwetherspoon.com/pubs/the-booking-office-edinburgh/",
+      "source_note": "Betreiberseite und Frühstückszeiten geprüft 2026-12-25; Preise nur Richtwert. Standortdaten: Open Postcode Geo (Postcode-Zentroid).",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=The%20Booking%20Office%20(Wetherspoon)%2017%20Waverley%20Bridge%2C%20Edinburgh%20EH1%201BQ",
+      "categories": [
+        "pub"
+      ],
+      "whimsical_type": null,
+      "whimsical_score_0_5": 0,
+      "local_made_score_0_5": 0,
+      "quirky_score_0_5": 0,
+      "dark_score_0_5": 0,
+      "links": [
+        {
+          "type": "homepage",
+          "label": "Pub / Öffnungszeiten",
+          "url": "https://www.jdwetherspoon.com/pubs/the-booking-office-edinburgh/",
+          "verified": true
+        },
+        {
+          "type": "menu",
+          "label": "Menü und Preise (Betreiber)",
+          "url": "https://www.jdwetherspoon.com/pub-menus/the-booking-office-edinburgh/",
+          "verified": true
+        },
+        {
+          "type": "info",
+          "label": "Frühstückszeiten (Wetherspoon)",
+          "url": "https://www.jdwetherspoon.com/contact/faqs/pubs",
+          "verified": true
+        },
+        {
+          "type": "info",
+          "label": "Preisrichtwerte (2026, Drittquelle)",
+          "url": "https://ukmenuhub.com/wetherspoons-breakfast-menu-prices/",
+          "verified": true
+        },
+        {
+          "type": "map",
+          "label": "Karte / genaue Adresse",
+          "url": "https://www.google.com/maps/search/?api=1&query=The%20Booking%20Office%20(Wetherspoon)%2017%20Waverley%20Bridge%2C%20Edinburgh%20EH1%201BQ",
+          "verified": true
+        },
+        {
+          "type": "info",
+          "label": "PLZ-Kartenreferenz",
+          "url": "https://www.getthedata.com/postcode/EH1-1BQ",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "the_standing_order_wetherspoon",
+      "name": "The Standing Order (Wetherspoon)",
+      "primary_category": "pub",
+      "address": "62–66 George Street, Edinburgh EH2 2LR",
+      "postcode": "EH2 2LR",
+      "lat": 55.95301388888889,
+      "lon": -3.1991527777777775,
+      "geocode_status": "representative_point",
+      "hours_snapshot": "Täglich 08:00–01:00 · Frühstück bis 12:00 (Zeiten vor Besuch prüfen)",
+      "hours_verified_on": "2026-12-25",
+      "hours_recheck_for_2027": true,
+      "price_level": "£",
+      "entry_or_experience_price": "",
+      "breakfast_price": "£ · Menü prüfen",
+      "food_available": true,
+      "whisky_score_0_5": 0,
+      "typical_visit_minutes": 45,
+      "indoor": true,
+      "outdoor": false,
+      "rain_option": true,
+      "historic_score_0_5": 4,
+      "creepy_score_0_5": 0,
+      "quiet_score_0_5": 0,
+      "tourist_score_0_5": 3,
+      "landscape_score_0_5": 0,
+      "feb_mar_fit_0_5": 5,
+      "reservation": "not_required",
+      "crowd_estimate": {},
+      "crowd_confidence": "unknown",
+      "event_spike": [],
+      "tags": [
+        "breakfast",
+        "budget",
+        "wetherspoon",
+        "cooked_breakfast"
+      ],
+      "notes": "Günstiges warmes Frühstück in der New Town; Preise sind je Filiale unterschiedlich. Scottish Breakfast und vegetarische Optionen; aktuelle Preise im Wetherspoon-Menü bzw. der App prüfen.",
+      "source_url": "https://www.jdwetherspoon.com/pubs/the-standing-order-edinburgh/",
+      "source_note": "Betreiberseite und Frühstückszeiten geprüft 2026-12-25; Preise nur Richtwert. Standortdaten: Wikimedia Commons (Gebäudepunkt).",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=The%20Standing%20Order%20(Wetherspoon)%2062%E2%80%9366%20George%20Street%2C%20Edinburgh%20EH2%202LR",
+      "categories": [
+        "pub"
+      ],
+      "whimsical_type": null,
+      "whimsical_score_0_5": 0,
+      "local_made_score_0_5": 0,
+      "quirky_score_0_5": 0,
+      "dark_score_0_5": 0,
+      "links": [
+        {
+          "type": "homepage",
+          "label": "Pub / Öffnungszeiten",
+          "url": "https://www.jdwetherspoon.com/pubs/the-standing-order-edinburgh/",
+          "verified": true
+        },
+        {
+          "type": "info",
+          "label": "Frühstückszeiten (Wetherspoon)",
+          "url": "https://www.jdwetherspoon.com/contact/faqs/pubs",
+          "verified": true
+        },
+        {
+          "type": "map",
+          "label": "Karte / genaue Adresse",
+          "url": "https://www.google.com/maps/search/?api=1&query=The%20Standing%20Order%20(Wetherspoon)%2062%E2%80%9366%20George%20Street%2C%20Edinburgh%20EH2%202LR",
+          "verified": true
+        },
+        {
+          "type": "info",
+          "label": "Gebäudepunkt / Standortquelle",
+          "url": "https://commons.wikimedia.org/wiki/Category:The_Standing_Order,_Edinburgh",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "snax_cafe_buccleuch_street",
+      "name": "Snax Cafe – Old Town",
+      "primary_category": "cafe",
+      "address": "118 Buccleuch Street, Edinburgh EH8 9NQ",
+      "postcode": "EH8 9NQ",
+      "lat": 55.941369,
+      "lon": -3.183681,
+      "geocode_status": "postcode_centroid",
+      "hours_snapshot": "Mo–Fr 08:00–15:00 · Sa/So 07:30–16:00",
+      "hours_verified_on": "2026-12-25",
+      "hours_recheck_for_2027": true,
+      "price_level": "£",
+      "entry_or_experience_price": "",
+      "food_available": true,
+      "whisky_score_0_5": 0,
+      "typical_visit_minutes": 30,
+      "indoor": true,
+      "outdoor": false,
+      "rain_option": true,
+      "historic_score_0_5": 0,
+      "creepy_score_0_5": 0,
+      "quiet_score_0_5": 3,
+      "tourist_score_0_5": 2,
+      "landscape_score_0_5": 0,
+      "feb_mar_fit_0_5": 5,
+      "reservation": "not_required",
+      "crowd_estimate": {},
+      "crowd_confidence": "unknown",
+      "event_spike": [],
+      "tags": [
+        "breakfast",
+        "rolls",
+        "budget",
+        "quick_lunch",
+        "cooked_breakfast"
+      ],
+      "notes": "Auf dem Weg von Dorstan House zur Altstadt. Ganztägig warmes Frühstück, auch vegetarisch/vegan. Klassisch £6.00–6.20, Bigger £7.80–9.00, Biggest £9.80–10.40 (Menüstand 2026, filialabhängig).",
+      "source_url": "https://www.snaxcafe.com/contact",
+      "source_note": "Öffnungszeiten, Anschrift und Menü auf Betreiberseite geprüft 2026-12-25; Kartenmarker PLZ-Mittelpunkt.",
+      "map_search_url": "https://www.google.com/maps/search/?api=1&query=Snax%20Cafe%20%E2%80%93%20Old%20Town%20118%20Buccleuch%20Street%2C%20Edinburgh%20EH8%209NQ",
+      "categories": [
+        "cafe"
+      ],
+      "whimsical_type": null,
+      "whimsical_score_0_5": 0,
+      "local_made_score_0_5": 0,
+      "quirky_score_0_5": 0,
+      "dark_score_0_5": 0,
+      "links": [
+        {
+          "type": "homepage",
+          "label": "Standorte / Öffnungszeiten",
+          "url": "https://www.snaxcafe.com/contact",
+          "verified": true
+        },
+        {
+          "type": "menu",
+          "label": "Frühstücksmenü",
+          "url": "https://www.snaxcafe.com/menu",
+          "verified": true
+        },
+        {
+          "type": "map",
+          "label": "Karte / genaue Adresse",
+          "url": "https://www.google.com/maps/search/?api=1&query=Snax%20Cafe%20%E2%80%93%20Old%20Town%20118%20Buccleuch%20Street%2C%20Edinburgh%20EH8%209NQ",
+          "verified": true
+        },
+        {
+          "type": "info",
+          "label": "PLZ-Kartenreferenz",
+          "url": "https://www.doogal.co.uk/ShowMap?postcode=EH8+9NQ",
+          "verified": true
+        }
+      ],
+      "breakfast_price": "£6–10.40"
     }
   ],
   "clusters": [
@@ -9086,6 +9339,17 @@
         "canongate_kirkyard"
       ],
       "notes": "Walkable thematic cluster; crowdier around Victoria Street/Castlehill, quieter toward Canongate."
+    },
+    {
+      "id": "budget_breakfast",
+      "name": "Günstiges Frühstück – Pubs & Cafés",
+      "poi_ids": [
+        "the_booking_office_wetherspoon",
+        "the_standing_order_wetherspoon",
+        "snax_cafe_buccleuch_street",
+        "snax_cafe_west_register_street"
+      ],
+      "notes": "Warme Frühstücksoptionen; Stand Dezember 2026, Preise und Zeiten erneut prüfen."
     }
   ],
   "filter_fields": [
@@ -9181,19 +9445,19 @@
     ],
     "accommodation": [
       {
-        "id": "alpha_guest_house",
-        "name": "Alpha Guest House",
+        "id": "dorstan_house",
+        "name": "Dorstan House",
         "category": "accommodation",
-        "phone": "+44 131 258 0810",
+        "phone": "+44 131 667 6721",
         "email": null,
-        "address": "19 Old Dalkeith Road, Edinburgh EH16 4TE, United Kingdom",
+        "address": "7 Priestfield Road, Edinburgh EH16 5HJ, United Kingdom",
         "action_buttons": [
           "call",
           "map"
         ],
-        "notes": "E-Mail-Adresse nach Buchung aus der Bestätigung in die private lokale Konfiguration übernehmen.",
-        "source_url": "https://alphaguesthouse.co.uk/",
-        "verified_on": "2026-08-08"
+        "notes": "Geplante Unterkunft (Buchung nicht bestätigt). 19.–21.02.2027, 2 Nächte. Frühstückskorb zum Mitnehmen inklusive; kein warmes Frühstück im Haus eingeplant. Vier kostenlose Stellplätze nach Verfügbarkeit, nicht reservierbar.",
+        "source_url": "https://www.booking.com/hotel/gb/dorstan-guest-house-edinburgh2.en-gb.html",
+        "verified_on": "2026-12-25"
       }
     ],
     "ferry": [

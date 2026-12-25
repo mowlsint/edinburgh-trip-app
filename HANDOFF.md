@@ -1,11 +1,11 @@
 # Handoff – Edinburgh Trip Navigator
 
-**Stand:** 08.08.2026  
-**App-Baseline:** `v0.1.5`  
-**Masterdaten:** `v1.2`  
-**Geplanter Reisezeitraum:** Februar bis Anfang April 2027  
-**Reiseform:** 2 Personen · Donnerstag–Montag · Auto bis IJmuiden · DFDS IJmuiden–Newcastle · danach Zug/ÖPNV · 2 Nächte Edinburgh  
-**Unterkunftsoption:** Alpha Guest House, 19 Old Dalkeith Road, Edinburgh EH16 4TE
+**Stand:** 25.12.2026  
+**App-Stand:** `v0.1.7`  
+**Masterdaten:** `v1.2.1`  
+**Geplanter Reisezeitraum:** 18.–22.02.2027 (Edinburgh 19.–21.02.2027)  
+**Reiseform:** 2 Personen · Donnerstag–Montag · DFDS IJmuiden–Newcastle (18.02.) · Newcastle–IJmuiden (21.02.) · Weiterreise ab Newcastle noch abzustimmen · 2 Nächte Edinburgh  
+**Unterkunftsoption:** Dorstan House, 7 Priestfield Road, Edinburgh EH16 5HJ
 
 ---
 
@@ -28,7 +28,7 @@ Die App soll gleichzeitig:
   - leicht düster / creepy
   - whimsical / witchy / quirky
 - einen jederzeit erreichbaren **SOS-/Notfallbereich** besitzen.
-- einen festen **🏠 Hotel-Button** zur Rücknavigation zum Alpha Guest House besitzen.
+- einen festen **🏠 Hotel-Button** zur Rücknavigation zum Dorstan House besitzen.
 - einen **🚌 Mobilitätsbereich** für Edinburghs Busverkehr besitzen.
 - **Dark Mode** unterstützen.
 - auf Android und iOS gut bedienbar sein.
@@ -58,6 +58,7 @@ Bereits umgesetzt:
   - Whisky.
 - Schnellfilter:
   - Essen,
+  - Frühstück (inkl. The Booking Office, The Standing Order und beide Snax Cafés),
   - Whisky,
   - ruhig,
   - Regen,
@@ -86,7 +87,7 @@ Ein POI kann mehreren Kategorien angehören, z. B.:
 
 Aktueller Bestand:
 
-- **118 POIs insgesamt**
+- **121 POIs insgesamt**
 - **34 Whimsical-Einträge**
 
 Whimsical beinhaltet u. a.:
@@ -149,7 +150,7 @@ UI:
 Viele neu recherchierte Whimsical-Orte haben bereits direkte Links.
 
 Beim älteren POI-Bestand existieren teilweise noch Such-Fallbacks.  
-Vor dem Finish sollen **möglichst alle 118 POIs echte direkte Links** zu Homepage, Menü, Tickets, Booking oder offizieller Infoseite erhalten.
+Vor dem Finish sollen **möglichst alle 121 POIs echte direkte Links** zu Homepage, Menü, Tickets, Booking oder offizieller Infoseite erhalten.
 
 ---
 
@@ -178,9 +179,9 @@ Permanenter **🏠 Hotel-Button**.
 
 Ziel:
 
-**Alpha Guest House**  
-19 Old Dalkeith Road  
-Edinburgh EH16 4TE
+**Dorstan House**  
+7 Priestfield Road  
+Edinburgh EH16 5HJ
 
 Optionen:
 
@@ -211,7 +212,7 @@ Der Bereich enthält u. a.:
 - Deutsches Generalkonsulat
 - DFDS
 - Fähren-Terminals
-- Alpha Guest House
+- Dorstan House
 - Karten-/Zahlungsmittel-Sperrhilfe
 - Taxi
 
@@ -370,7 +371,7 @@ Zusätzliche `event_spike`-Hinweise berücksichtigen z. B. Rugby- oder Fußballt
 
 ## 10. Datenqualität / Geodaten
 
-Der Datensatz enthält aktuell 118 POIs.
+Der Datensatz enthält aktuell 121 POIs.
 
 Bei einem Teil des ursprünglichen Datenbestands beruhen Koordinaten noch auf Postcode-Zentroiden oder repräsentativen Punkten.
 
@@ -464,7 +465,7 @@ Neu prüfen:
 
 ### Unterkunft
 
-Alpha Guest House prüfen:
+Dorstan House als geplante Unterkunft (keine Buchungsbestätigung) eingetragen. Frühstückskorb inklusive; warmes Frühstück in Pubs/Cafés. Vor Reise prüfen:
 
 - Verfügbarkeit
 - Twin Room
@@ -538,7 +539,7 @@ Der Nutzer muss bewusst auf den Telefon-Button tippen.
 
 ### Phase A – Datenrefresh
 
-1. alle 118 POIs auf Existenz prüfen
+1. alle 121 POIs auf Existenz prüfen
 2. Öffnungszeiten aktualisieren
 3. Preise aktualisieren
 4. direkte Links vervollständigen
@@ -621,7 +622,7 @@ Testmatrix:
 
 ## 16. Repository-Baseline
 
-Die folgende Dateikombination bildet den bekannten Stand `v0.1.5`:
+Historische Referenz des Stands `v0.1.5` vom August 2026 (die nachstehenden Hashes gelten nicht für v0.1.7):
 
 - `index.html` — SHA-256 kurz: `3fe85f71d48dee43`
 - `styles.css` — SHA-256 kurz: `345282097cdc5320`
@@ -655,7 +656,7 @@ Die alte `edinburgh_master_v1_1.json` kann als Archiv im Repo bleiben, wird von 
 
 Die App gilt als „reisebereit“, wenn:
 
-- [ ] tatsächlicher Reisetermin steht
+- [x] tatsächlicher Reisetermin steht (19.–21.02.2027 in Edinburgh; Reise 18.–22.02.2027)
 - [ ] DFDS gebucht und Fahrzeiten in App / Reiseinfo aktuell
 - [ ] Unterkunft gebucht
 - [ ] Bahnverbindungen geplant
@@ -680,9 +681,9 @@ Die App gilt als „reisebereit“, wenn:
 
 Den folgenden Text zusammen mit `HANDOFF.md` und möglichst der aktuellen ZIP-/Repo-Version hochladen:
 
-> Wir setzen das Projekt **Edinburgh Trip Navigator** fort. Lies zuerst die beigefügte `HANDOFF.md` und die aktuellen Projektdateien vollständig. Die bekannte Baseline ist App `v0.1.5` mit Masterdaten `v1.2` vom 08.08.2026. Prüfe zunächst, ob der Repository-Stand noch dieser Baseline entspricht oder inzwischen weiterentwickelt wurde.  
+> Wir setzen das Projekt **Edinburgh Trip Navigator** fort. Lies zuerst die beigefügte `HANDOFF.md` und die aktuellen Projektdateien vollständig. Der aktuelle Stand ist App `v0.1.7` mit Masterdaten `v1.2.1` vom 25.12.2026. Prüfe zunächst, ob der Repository-Stand noch dieser Baseline entspricht oder inzwischen weiterentwickelt wurde.  
 >
-> Ziel ist das Finish für unsere Edinburgh-Reise Februar bis Anfang April 2027: zwei Personen, DFDS IJmuiden–Newcastle, danach Bahn/ÖPNV, Unterkunftsoption Alpha Guest House. Die App soll Karte und Liste, Kategorien, Standortsortierung, Dark Mode, SOS, Hotel-Rückkehr, Businformationen und die zusätzliche Kategorie Whimsical unterstützen.  
+> Ziel ist das Finish für unsere Edinburgh-Reise 19.–21.02.2027 (Gesamtreise 18.–22.02.2027): zwei Personen, DFDS IJmuiden–Newcastle, Weiterreise ab Newcastle noch abzustimmen, Unterkunftsoption Dorstan House. Die App soll Karte und Liste, Kategorien, Standortsortierung, Dark Mode, SOS, Hotel-Rückkehr, Businformationen und die zusätzliche Kategorie Whimsical unterstützen.  
 >
 > Beginne **nicht** mit einem Rewrite. Bewahre die bestehende Architektur, sofern kein konkreter technischer Grund dagegen spricht. Arbeite zuerst die Finish-Roadmap in `HANDOFF.md` ab: aktuelle 2027-Daten recherchieren, POI-Links und exakte Koordinaten vervollständigen, Öffnungszeiten maschinenlesbar machen, „Jetzt geöffnet“ implementieren und anschließend PWA/Offline-Funktionen ergänzen.  
 >
@@ -694,4 +695,4 @@ Den folgenden Text zusammen mit `HANDOFF.md` und möglichst der aktuellen ZIP-/R
 
 **Erst Daten frisch machen. Dann Logik. Dann Offline/PWA. Dann Reise-Endtest.**
 
-Nicht neu erfinden – **v0.1.5 weiterentwickeln.**
+Bestehende App **v0.1.7 weiterentwickeln.**

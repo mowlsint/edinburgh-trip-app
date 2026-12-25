@@ -58,19 +58,19 @@
   ],
   "accommodation": [
     {
-      "id": "alpha_guest_house",
-      "name": "Alpha Guest House",
+      "id": "dorstan_house",
+      "name": "Dorstan House",
       "category": "accommodation",
-      "phone": "+44 131 258 0810",
+      "phone": "+44 131 667 6721",
       "email": null,
-      "address": "19 Old Dalkeith Road, Edinburgh EH16 4TE, United Kingdom",
+      "address": "7 Priestfield Road, Edinburgh EH16 5HJ, United Kingdom",
       "action_buttons": [
         "call",
         "map"
       ],
-      "notes": "E-Mail-Adresse nach Buchung aus der Bestätigung in die private lokale Konfiguration übernehmen.",
-      "source_url": "https://alphaguesthouse.co.uk/",
-      "verified_on": "2026-08-08"
+      "notes": "Geplante Unterkunft (Buchung nicht bestätigt). 19.–21.02.2027, 2 Nächte. Frühstückskorb zum Mitnehmen inklusive; kein warmes Frühstück im Haus eingeplant. Vier kostenlose Stellplätze nach Verfügbarkeit, nicht reservierbar.",
+      "source_url": "https://www.booking.com/hotel/gb/dorstan-guest-house-edinburgh2.en-gb.html",
+      "verified_on": "2026-12-25"
     }
   ],
   "ferry": [

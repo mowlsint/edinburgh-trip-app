@@ -21,7 +21,7 @@
 <body>
   <header class="topbar">
     <div>
-      <div class="eyebrow">Edinburgh 2027</div>
+      <div class="eyebrow">Edinburgh · 19.–21.02.2027</div>
       <h1>Trip Navigator</h1>
     </div>
     <div class="header-actions">
@@ -51,6 +51,7 @@
       <div class="section-label">Schnellfilter</div>
       <div class="chip-wrap">
         <button class="chip filter-chip" data-filter="food">🍽 Essen</button>
+        <button class="chip filter-chip" data-filter="breakfast">🍳 Frühstück</button>
         <button class="chip filter-chip" data-filter="whisky">🥃 Whisky</button>
         <button class="chip filter-chip" data-filter="quiet">🤫 eher ruhig</button>
         <button class="chip filter-chip" data-filter="rain">🌧 Regenoption</button>
@@ -122,13 +123,13 @@
     </div>
 
     <div class="hotel-transit-card">
-      <strong>🏠 Zurück zum Alpha Guest House</strong>
-      <span>19 Old Dalkeith Road, EH16 4TE</span>
+      <strong>🏠 Zurück zum Dorstan House</strong>
+      <span>7 Priestfield Road, EH16 5HJ</span>
       <button id="busToHotelBtn" class="primary">🚌 Route ab meinem Standort</button>
     </div>
 
     <section class="emergency-section">
-      <h3>Relevante Linien · Snapshot 2026</h3>
+      <h3>Haltestelle Priestfield Road · Stand 12/2026</h3>
       <div id="busServiceList"></div>
       <p class="small-note">Für die Reise 2027 werden die Linien kurz vorher erneut geprüft.</p>
     </section>
@@ -141,14 +142,24 @@
     <div class="dialog-head hotel-head">
       <div>
         <div class="eyebrow">Schnell zurück</div>
-        <h2>🏠 Alpha Guest House</h2>
+        <h2>🏠 Dorstan House</h2>
       </div>
       <button id="closeHotelBtn" class="close-btn" aria-label="Schließen"><span aria-hidden="true">×</span><b>Schließen</b></button>
     </div>
     <div class="hotel-address">
-      19 Old Dalkeith Road<br>
-      Edinburgh EH16 4TE
+      7 Priestfield Road<br>
+      Edinburgh EH16 5HJ
     </div>
+    <div class="hotel-transit-card">
+      <strong>19.–21.02.2027 · 2 Nächte · Unterkunft geplant</strong>
+      <span>Frühstückskorb zum Mitnehmen inklusive. Warmes Frühstück: Schnellfilter 🍳 Frühstück.</span>
+      <span>Check-in 16:00–23:30 · Check-out bis 10:00 (Angaben des Buchungsportals). Ankunftszeit vorab mitteilen.</span>
+      <span>Vier kostenlose Parkplätze nach Verfügbarkeit; nicht reservierbar.</span>
+      <span>Preisrichtwert: ca. 215 € für 2 Personen / 2 Nächte (25.12.2026; Angebot und Stornobedingungen erneut prüfen).</span>
+      <a href="tel:+441316676721">📞 +44 131 667 6721</a>
+      <a href="https://www.booking.com/hotel/gb/dorstan-guest-house-edinburgh2.en-gb.html?checkin=2027-02-19&amp;checkout=2027-02-21&amp;group_adults=2&amp;group_children=0&amp;no_rooms=1&amp;selected_currency=EUR" target="_blank" rel="noopener">Verfügbarkeit &amp; aktuellen Preis prüfen</a>
+    </div>
+    <p class="small-note">Reiseplanung: DFDS IJmuiden → Newcastle am 18.02., Edinburgh ab 19.02.; Rückfahrt Newcastle → IJmuiden am 21.02., Ankunft 22.02.2027. Buchungen und Fahrzeiten noch prüfen.</p>
     <div id="hotelLocationStatus" class="reference-info">Aktueller Standort wird erst beim Start der Route abgefragt.</div>
     <div class="hotel-route-grid">
       <button class="hotel-route-btn transit" data-mode="transit">🚌<strong>Bus / ÖPNV</strong><span>Route in Maps öffnen</span></button>
@@ -237,6 +248,6 @@
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
           integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
           crossorigin=""></script>
-  <script src="app.js?v=0.1.6"></script>
+  <script src="app.js?v=0.1.7"></script>
 </body>
 </html>

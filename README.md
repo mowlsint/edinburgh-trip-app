@@ -1,10 +1,11 @@
 # Edinburgh Trip App – Datenbasis
 
-Datenbestand für eine spätere HTML-App zur Edinburgh-Reise 2027.
+Statische HTML-App zur geplanten Edinburgh-Reise 19.–21.02.2027 (Gesamtreise 18.–22.02.2027). App v0.1.7 · Dorstan House als Unterkunftsoption · Frühstücks-Schnellfilter mit günstigen Pubs und Cafés.
 
 ## Inhalt
 
-- `data/edinburgh_master_v1_1.json` – kompletter POI-Masterdatensatz inkl. Emergency-&-Help-Bereich
+- `data/edinburgh_master_v1_2.json` – aktiver POI-Masterdatensatz v1.2.1 inkl. Emergency-&-Help-Bereich (121 POIs)
+- `data/edinburgh_master_v1_1.json` – historische Archivversion
 - `data/emergency_contacts.json` – kompakter Datensatz nur für den Notfall-Screen
 - `config/private.example.json` – Vorlage für persönliche Reisedaten
 - `docs/EMERGENCY_SCREEN.md` – UI-Spezifikation des Notfallbuttons
@@ -21,5 +22,5 @@ der Unterkunft können im Repository liegen.
 
 ## Datenqualität
 
-Öffnungszeiten und Kontaktdaten sind ein Snapshot vom 08.08.2026 und müssen kurz vor der Reise 2027
+Öffnungszeiten und Kontaktdaten sind 2026-Snapshots (Frühstücksorte und Unterkunft aktualisiert am 25.12.2026) und müssen kurz vor der Reise 2027
 nochmals geprüft werden. Crowd-Werte im POI-Datensatz sind Planungsprognosen, keine Live-Daten.

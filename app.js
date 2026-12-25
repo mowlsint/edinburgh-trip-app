@@ -137,16 +137,16 @@ function safe(v,fallback="–"){ return (v===null || v===undefined || v==="") ? 
 
 async function loadData(){
   const [m,e,t] = await Promise.all([
-    fetch("data/edinburgh_master_v1_2.json?v=0.1.5").then(r=>r.json()),
-    fetch("data/emergency_contacts.json?v=0.1.5").then(r=>r.json()),
-    fetch("data/transit.json?v=0.1.5").then(r=>r.json())
+    fetch("data/edinburgh_master_v1_2.json?v=0.1.7").then(r=>r.json()),
+    fetch("data/emergency_contacts.json?v=0.1.7").then(r=>r.json()),
+    fetch("data/transit.json?v=0.1.7").then(r=>r.json())
   ]);
   master=m; emergency=e; transit=t; pois=m.pois || [];
   buildCategoryButtons();
   buildEmergency();
   buildTransit();
   applyFilters();
-  document.getElementById("statusText").textContent = "Datenstand v1.2 · App v0.1.6";
+  document.getElementById("statusText").textContent = "Datenstand v1.2.1 · App v0.1.7";
   setTimeout(() => map.invalidateSize({pan:false}), 80);
   setTimeout(() => map.invalidateSize({pan:false}), 500);
 }
@@ -184,6 +184,7 @@ function buildCategoryButtons(){
 function matchesQuickFilters(p){
   for(const f of activeFilters){
     if(f==="food" && !p.food_available) return false;
+    if(f==="breakfast" && !p.tags?.includes("breakfast")) return false;
     if(f==="whisky" && (p.whisky_score_0_5||0)<3) return false;
     if(f==="quiet" && (p.quiet_score_0_5||0)<4) return false;
     if(f==="rain" && !p.rain_option) return false;
@@ -233,13 +234,14 @@ function renderList(){
     node.querySelector(".poi-address").textContent=p.address;
     node.querySelector(".distance-badge").textContent=p._distance==null?"":`${p._distance.toFixed(1)} km`;
     node.querySelector(".poi-hours").textContent=safe(p.hours_snapshot);
-    node.querySelector(".poi-price").textContent=safe(p.price_level || p.entry_or_experience_price);
+    node.querySelector(".poi-price").textContent=safe(p.breakfast_price || p.price_level || p.entry_or_experience_price);
     node.querySelector(".poi-duration").textContent=p.typical_visit_minutes?`${p.typical_visit_minutes} min`:"–";
     node.querySelector(".poi-crowd").textContent=currentCrowd(p);
     node.querySelector(".poi-notes").textContent=safe(p.notes,"");
     const badges=node.querySelector(".badges");
     const values=[];
     if(p.food_available) values.push("🍽 Essen");
+    if(p.tags?.includes("breakfast")) values.push("🍳 Frühstück");
     if((p.whisky_score_0_5||0)>=3) values.push(`🥃 ${p.whisky_score_0_5}/5`);
     if((p.quiet_score_0_5||0)>=4) values.push("🤫 ruhig");
     if((p.historic_score_0_5||0)>=4) values.push("🏚 historisch");
@@ -249,7 +251,7 @@ function renderList(){
     values.slice(0,7).forEach(t=>{ const s=document.createElement("span"); s.className=t.startsWith("🔮")?"badge whimsical-badge":"badge"; s.textContent=t; badges.appendChild(s); });
     node.querySelector(".map-focus").onclick=()=>focusPoi(p);
     const maps=node.querySelector(".maps-link");
-    maps.href=`https://www.openstreetmap.org/?mlat=${p.lat}&mlon=${p.lon}#map=17/${p.lat}/${p.lon}`;
+    maps.href=p.tags?.includes("breakfast") && p.map_search_url ? p.map_search_url : `https://www.openstreetmap.org/?mlat=${p.lat}&mlon=${p.lon}#map=17/${p.lat}/${p.lon}`;
     const linksBtn=node.querySelector(".links-open");
     linksBtn.textContent=`🔗 Links · ${(p.links||[]).length}`;
     linksBtn.onclick=()=>openPoiLinks(p);
@@ -373,8 +375,8 @@ function useGeolocation(){
 
 
 const HOTEL = {
-  name: "Alpha Guest House",
-  address: "19 Old Dalkeith Road, Edinburgh EH16 4TE, United Kingdom"
+  name: "Dorstan House",
+  address: "7 Priestfield Road, Edinburgh EH16 5HJ, United Kingdom"
 };
 
 function googleDirectionsUrl(mode, origin=null){

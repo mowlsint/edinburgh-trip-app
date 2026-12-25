@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "Edinburgh Bus & Transit",
-    "verified_on": "2026-08-08",
+    "verified_on": "2026-12-25",
     "recheck_before_trip": true,
-    "note_de": "Live-Abfahrten werden über Lothian Buses geöffnet. Die App speichert nur stabile Links und einen 2026-Snapshot relevanter Linien."
+    "note_de": "Live-Abfahrten werden über Lothian Buses geöffnet. Linien an der Haltestelle Priestfield Road: Snapshot Dezember 2026; Fahrtrichtung und Abfahrtszeiten vor der Reise erneut prüfen."
   },
   "official": {
     "live_times_url": "https://www.lothianbuses.com/live-times/",
@@ -13,39 +13,35 @@
     "nightbus_url": "https://www.lothianbuses.com/our-services/nightbus/"
   },
   "hotel": {
-    "name": "Alpha Guest House",
-    "address": "19 Old Dalkeith Road, Edinburgh EH16 4TE, United Kingdom"
+    "name": "Dorstan House",
+    "address": "7 Priestfield Road, Edinburgh EH16 5HJ, United Kingdom",
+    "nearest_stop": "Priestfield Road (Dalkeith Road)",
+    "source_url": "https://busmaps.com/en/uk/public_transit-stop-Priestfield-Road-12956718134152031990"
   },
   "relevant_services": [
     {
+      "service": "14",
+      "route_snapshot": "Muirhouse ↔ Greendykes",
+      "why_relevant": "Priestfield Road / Dalkeith Road ↔ South Bridge (Altstadt).",
+      "timetable_url": "https://www.lothianbuses.com/timetable/?service_name=14"
+    },
+    {
+      "service": "30",
+      "route_snapshot": "Clovenstone ↔ Queen Margaret Uni",
+      "why_relevant": "Priestfield Road / Dalkeith Road; Verbindung in Richtung Zentrum.",
+      "timetable_url": "https://www.lothianbuses.com/timetable/?service_name=30"
+    },
+    {
       "service": "33",
-      "route_snapshot": "Westburn ↔ Millerhill",
-      "why_relevant": "Old Dalkeith Road corridor; useful city-centre connection candidate.",
+      "route_snapshot": "Linie 33 · Dalkeith Road",
+      "why_relevant": "Haltestelle Priestfield Road; Verbindung im Live-Planer prüfen.",
       "timetable_url": "https://www.lothianbuses.com/timetable/?service_name=33"
     },
     {
-      "service": "24",
-      "route_snapshot": "West Granton ↔ Royal Infirmary",
-      "why_relevant": "Old Dalkeith Road / Royal Infirmary corridor.",
-      "timetable_url": "https://www.lothianbuses.com/timetable/?service_name=24"
-    },
-    {
-      "service": "38",
-      "route_snapshot": "West Granton ↔ Royal Infirmary",
-      "why_relevant": "Old Dalkeith Road / Royal Infirmary corridor.",
-      "timetable_url": "https://www.lothianbuses.com/timetable/?service_name=38"
-    },
-    {
-      "service": "49",
-      "route_snapshot": "Royal Infirmary ↔ Fort Kinnaird",
-      "why_relevant": "Old Dalkeith Road / Royal Infirmary corridor.",
-      "timetable_url": "https://www.lothianbuses.com/timetable/?service_name=49"
-    },
-    {
-      "service": "N31",
-      "route_snapshot": "City Centre ↔ Bonnyrigg",
-      "why_relevant": "Aktuelle NightBus-Linie in Richtung Süden; exakten Hotel-Stopp im Live-Planer prüfen.",
-      "timetable_url": "https://www.lothianbuses.com/timetable/?service_name=N31"
+      "service": "N30",
+      "route_snapshot": "Westside Plaza ↔ Musselburgh (NightBus)",
+      "why_relevant": "Nachtbus-Kandidat für Priestfield Road; Verkehrstage, Richtung und Haltestelle prüfen.",
+      "timetable_url": "https://www.lothianbuses.com/timetable/?service_name=N30"
     }
   ]
 }
