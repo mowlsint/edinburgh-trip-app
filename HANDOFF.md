@@ -1,13 +1,17 @@
 # Handoff – Edinburgh Trip Navigator
 
 **Stand:** 25.12.2026  
-**App-Stand:** `v0.1.7`  
-**Masterdaten:** `v1.2.1`  
+**App-Stand:** `v0.1.8`  
+**Masterdaten:** `v1.3`  
 **Geplanter Reisezeitraum:** 18.–22.02.2027 (Edinburgh 19.–21.02.2027)  
 **Reiseform:** 2 Personen · Donnerstag–Montag · DFDS IJmuiden–Newcastle (18.02.) · Newcastle–IJmuiden (21.02.) · Weiterreise ab Newcastle noch abzustimmen · 2 Nächte Edinburgh  
 **Unterkunftsoption:** Dorstan House, 7 Priestfield Road, Edinburgh EH16 5HJ
 
 ---
+
+## Update 25.12.2026 · v0.1.8 / Daten v1.3
+
+Alle 121 bisherigen POIs einzeln recherchiert, 39 neue POIs ergänzt, insgesamt 160. 147 Betreiber-/Behörden-/offizielle Tourismusquellen, 10 Verzeichnisse, 3 unklare Fälle (siehe `review_status`). Öffnungen sind keine Zusage für Februar 2027; `trip_availability` markiert besondere Prüfhinweise und Schließungen. Neue Schnellfilter: B&B → Innenstadt (16 POIs entlang Newington/Southside), Livemusik, freier Eintritt. Unterkunftsdialog erlaubt Entfernungssortierung ab Dorstan House (PLZ-Näherung, Luftlinie). Externe Navigation per Adresslinks bevorzugt; Kartenpunkte können PLZ-Zentroiden oder repräsentative Punkte sein. Quellenlinks und Reisehinweise stehen im Datensatz.
 
 ## 1. Ziel des Projekts
 
@@ -58,7 +62,10 @@ Bereits umgesetzt:
   - Whisky.
 - Schnellfilter:
   - Essen,
-  - Frühstück (inkl. The Booking Office, The Standing Order und beide Snax Cafés),
+  - Frühstück (inkl. The Booking Office, The Standing Order, beide Snax Cafés, The Abbey und Newington Cafe),
+  - B&B → Innenstadt,
+  - Livemusik,
+  - freier Eintritt,
   - Whisky,
   - ruhig,
   - Regen,
@@ -87,8 +94,8 @@ Ein POI kann mehreren Kategorien angehören, z. B.:
 
 Aktueller Bestand:
 
-- **121 POIs insgesamt**
-- **34 Whimsical-Einträge**
+- **160 POIs insgesamt**
+- **42 Whimsical-Einträge**
 
 Whimsical beinhaltet u. a.:
 

@@ -3,11 +3,11 @@ Wir setzen das Projekt **Edinburgh Trip Navigator** fort.
 Lies zuerst die beigefügte `HANDOFF.md` und danach die aktuellen Repository-/Projektdateien vollständig.
 
 Bekannte Baseline:
-- App v0.1.7
-- Masterdaten v1.2.1
+- App v0.1.8
+- Masterdaten v1.3
 - Stand 25.12.2026
-- 121 POIs
-- 34 Whimsical-Einträge
+- 160 POIs
+- 42 Whimsical-Einträge
 - GitHub Pages / statische HTML-App
 - Leaflet + OpenStreetMap
 - Karte + Liste
@@ -19,7 +19,7 @@ Bekannte Baseline:
 - Whimsical-Kategorie
 - Links pro POI
 
-Ziel: Finish für Edinburgh-Reise 19.–21.02.2027 (Gesamtreise 18.–22.02.2027). Geplante Unterkunft: Dorstan House, mit Frühstückskorb. Frühstücks-Schnellfilter mit günstigen Pubs und Cafés vorhanden; Buchungsstatus und Fahrzeiten offen.
+Ziel: Finish für Edinburgh-Reise 19.–21.02.2027 (Gesamtreise 18.–22.02.2027). Geplante Unterkunft: Dorstan House, mit Frühstückskorb. Alle bisherigen POIs am 25.12.2026 geprüft, 39 ergänzt. Schnellfilter für Frühstück, B&B → Innenstadt, Livemusik und freien Eintritt vorhanden; Buchungsstatus und Fahrzeiten offen.
 
 Bitte keinen Rewrite beginnen. Prüfe zuerst, ob die Dateien noch der Baseline entsprechen.
 Danach die Finish-Roadmap aus HANDOFF.md abarbeiten:

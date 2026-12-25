@@ -120,6 +120,7 @@ function crowdLabel(value){
 }
 function currentCrowd(p){
   const h = new Date().getHours();
+  if(h<12) return "–";
   const slot = h < 15 ? "12_15" : h < 18 ? "15_18" : h < 21 ? "18_21" : "21_00";
   return crowdLabel(p.crowd_estimate?.[slot]);
 }
@@ -137,16 +138,16 @@ function safe(v,fallback="–"){ return (v===null || v===undefined || v==="") ? 
 
 async function loadData(){
   const [m,e,t] = await Promise.all([
-    fetch("data/edinburgh_master_v1_2.json?v=0.1.7").then(r=>r.json()),
-    fetch("data/emergency_contacts.json?v=0.1.7").then(r=>r.json()),
-    fetch("data/transit.json?v=0.1.7").then(r=>r.json())
+    fetch("data/edinburgh_master_v1_2.json?v=0.1.8").then(r=>r.json()),
+    fetch("data/emergency_contacts.json?v=0.1.8").then(r=>r.json()),
+    fetch("data/transit.json?v=0.1.8").then(r=>r.json())
   ]);
   master=m; emergency=e; transit=t; pois=m.pois || [];
   buildCategoryButtons();
   buildEmergency();
   buildTransit();
   applyFilters();
-  document.getElementById("statusText").textContent = "Datenstand v1.2.1 · App v0.1.7";
+  document.getElementById("statusText").textContent = "Datenstand v1.3 · App v0.1.8";
   setTimeout(() => map.invalidateSize({pan:false}), 80);
   setTimeout(() => map.invalidateSize({pan:false}), 500);
 }
@@ -185,6 +186,9 @@ function matchesQuickFilters(p){
   for(const f of activeFilters){
     if(f==="food" && !p.food_available) return false;
     if(f==="breakfast" && !p.tags?.includes("breakfast")) return false;
+    if(f==="near_hotel" && !p.tags?.includes("near_hotel")) return false;
+    if(f==="live_music" && !p.tags?.includes("live_music")) return false;
+    if(f==="free_entry" && !p.tags?.includes("free_entry")) return false;
     if(f==="whisky" && (p.whisky_score_0_5||0)<3) return false;
     if(f==="quiet" && (p.quiet_score_0_5||0)<4) return false;
     if(f==="rain" && !p.rain_option) return false;
@@ -232,14 +236,20 @@ function renderList(){
     categoryEl.style.color=categoryColor(p.primary_category);
     node.querySelector(".poi-name").textContent=p.name;
     node.querySelector(".poi-address").textContent=p.address;
-    node.querySelector(".distance-badge").textContent=p._distance==null?"":`${p._distance.toFixed(1)} km`;
+    node.querySelector(".distance-badge").textContent=p._distance==null?"":`${p._distance.toFixed(1)} km Luftlinie`;
     node.querySelector(".poi-hours").textContent=safe(p.hours_snapshot);
-    node.querySelector(".poi-price").textContent=safe(p.breakfast_price || p.price_level || p.entry_or_experience_price);
+    node.querySelector(".poi-price").textContent=safe(p.breakfast_price || p.entry_or_experience_price || p.price_level);
     node.querySelector(".poi-duration").textContent=p.typical_visit_minutes?`${p.typical_visit_minutes} min`:"–";
     node.querySelector(".poi-crowd").textContent=currentCrowd(p);
     node.querySelector(".poi-notes").textContent=safe(p.notes,"");
     const badges=node.querySelector(".badges");
     const values=[];
+    const tripBadge=({closed_for_trip:"⛔ Am Reisetermin geschlossen",seasonal_check:"⚠️ Winteröffnung prüfen",reopening_check:"⚠️ Wiedereröffnung prüfen",unconfirmed:"⚠️ Öffnung unbestätigt",tide_check:"⚠️ Gezeiten prüfen"})[p.trip_availability];
+    if(tripBadge) values.push(tripBadge);
+    else if(p.review_status==="uncertain") values.push("⚠️ Öffnung unbestätigt");
+    if(p.tags?.includes("near_hotel")) values.push("🏠 B&B – Innenstadt");
+    if(p.tags?.includes("live_music")) values.push("🎶 Livemusik");
+    if(p.tags?.includes("free_entry")) values.push("🆓 Freier Eintritt");
     if(p.food_available) values.push("🍽 Essen");
     if(p.tags?.includes("breakfast")) values.push("🍳 Frühstück");
     if((p.whisky_score_0_5||0)>=3) values.push(`🥃 ${p.whisky_score_0_5}/5`);
@@ -248,10 +258,10 @@ function renderList(){
     if((p.creepy_score_0_5||0)>=3) values.push("👻 düster");
     if(p.rain_option) values.push("🌧 Regen");
     if((p.whimsical_score_0_5||0)>=3) values.push(`🔮 Whimsical ${p.whimsical_score_0_5}/5`);
-    values.slice(0,7).forEach(t=>{ const s=document.createElement("span"); s.className=t.startsWith("🔮")?"badge whimsical-badge":"badge"; s.textContent=t; badges.appendChild(s); });
+    values.slice(0,10).forEach(t=>{ const s=document.createElement("span"); s.className=t.startsWith("🔮")?"badge whimsical-badge":"badge"; s.textContent=t; badges.appendChild(s); });
     node.querySelector(".map-focus").onclick=()=>focusPoi(p);
     const maps=node.querySelector(".maps-link");
-    maps.href=p.tags?.includes("breakfast") && p.map_search_url ? p.map_search_url : `https://www.openstreetmap.org/?mlat=${p.lat}&mlon=${p.lon}#map=17/${p.lat}/${p.lon}`;
+    maps.href=p.map_search_url ? p.map_search_url : `https://www.openstreetmap.org/?mlat=${p.lat}&mlon=${p.lon}#map=17/${p.lat}/${p.lon}`;
     const linksBtn=node.querySelector(".links-open");
     linksBtn.textContent=`🔗 Links · ${(p.links||[]).length}`;
     linksBtn.onclick=()=>openPoiLinks(p);
@@ -626,6 +636,12 @@ document.getElementById("busToHotelBtn").addEventListener("click",()=>routeToHot
 const hotelDialog = document.getElementById("hotelDialog");
 document.getElementById("floatingHotelBtn").addEventListener("click",()=>openModal(hotelDialog));
 document.getElementById("closeHotelBtn").addEventListener("click",()=>closeModal(hotelDialog));
+document.getElementById("hotelReferenceBtn").addEventListener("click",()=>{
+  const h=master?.meta?.hotel_reference;
+  if(!h || !Number.isFinite(h.lat) || !Number.isFinite(h.lon)) return;
+  closeModal(hotelDialog);
+  setReference(h.lat,h.lon,"Dorstan House (PLZ-Näherung)");
+});
 document.querySelectorAll(".hotel-route-btn[data-mode]").forEach(btn=>{
   btn.addEventListener("click",()=>routeToHotel(btn.dataset.mode));
 });

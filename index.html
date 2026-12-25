@@ -52,6 +52,9 @@
       <div class="chip-wrap">
         <button class="chip filter-chip" data-filter="food">🍽 Essen</button>
         <button class="chip filter-chip" data-filter="breakfast">🍳 Frühstück</button>
+        <button class="chip filter-chip" data-filter="near_hotel">🏠 B&amp;B → Innenstadt</button>
+        <button class="chip filter-chip" data-filter="live_music">🎶 Livemusik</button>
+        <button class="chip filter-chip" data-filter="free_entry">🆓 Freier Eintritt</button>
         <button class="chip filter-chip" data-filter="whisky">🥃 Whisky</button>
         <button class="chip filter-chip" data-filter="quiet">🤫 eher ruhig</button>
         <button class="chip filter-chip" data-filter="rain">🌧 Regenoption</button>
@@ -166,6 +169,7 @@
       <button class="hotel-route-btn walk" data-mode="walking">🚶<strong>Zu Fuß</strong><span>Fußweg öffnen</span></button>
       <a class="hotel-route-btn taxi" href="tel:+441312292468">🚕<strong>Taxi</strong><span>Central Taxis anrufen</span></a>
       <button id="hotelMapBtn" class="hotel-route-btn map-only">📍<strong>Hotelkarte</strong><span>Ziel anzeigen</span></button>
+      <button id="hotelReferenceBtn" class="hotel-route-btn map-only">📍<strong>Entfernung ab B&amp;B</strong><span>POIs nach Luftlinie sortieren</span></button>
     </div>
       </div>
   </div>
@@ -234,7 +238,7 @@
         <div><span>Öffnung</span><strong class="poi-hours"></strong></div>
         <div><span>Preis</span><strong class="poi-price"></strong></div>
         <div><span>Dauer</span><strong class="poi-duration"></strong></div>
-        <div><span>Besucher</span><strong class="poi-crowd"></strong></div>
+        <div><span>Andrang (geschätzt)</span><strong class="poi-crowd"></strong></div>
       </div>
       <div class="poi-notes"></div>
       <div class="poi-actions">
@@ -248,6 +252,6 @@
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
           integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
           crossorigin=""></script>
-  <script src="app.js?v=0.1.7"></script>
+  <script src="app.js?v=0.1.8"></script>
 </body>
 </html>
