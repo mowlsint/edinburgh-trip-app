@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#193a3e">
+  <title>Edinburgh · Taschenstadtplan</title>
+  <link rel="stylesheet" href="print-guide.css?v=1.0">
+  <script defer src="print-guide.js?v=1.0"></script>
+</head>
+<body>
+  <header class="toolbar no-print">
+    <div><a class="back" href="index.html">← Trip Navigator</a><h1>Taschenstadtplan</h1><p>19.–21. Februar 2027 · A3 hoch · beidseitig</p></div>
+    <div class="toolbar-actions">
+      <a id="defaultPdf" class="button secondary" href="print-maps/Edinburgh-Taschenstadtplan-A3.pdf" download>Standard-PDF</a>
+      <button id="printBtn" disabled>Drucken / PDF speichern</button>
+    </div>
+  </header>
+  <div class="workspace-guide">
+    <aside class="selector no-print" aria-label="Ortsauswahl">
+      <h2>Orte auswählen</h2>
+      <p>Wähle bis zu 80 Orte. Die Kennungen bleiben beim Auswählen unverändert.</p>
+      <div class="selection-actions"><button id="resetBtn" class="secondary">Standard</button><button id="clearBtn" class="secondary">Leeren</button></div>
+      <label class="search">Ort oder Kennung suchen<input type="search" id="searchBox" placeholder="z. B. A12, Museum, Frühstück"></label>
+      <div id="selectionStatus" class="selection-status" role="status">Daten werden geladen …</div>
+      <div id="selectorList"></div>
+      <p class="muted" id="outsideStatus"></p>
+    </aside>
+    <main>
+      <div class="instructions no-print">
+        <p><strong>Druck:</strong> A3 Hochformat · beidseitig an der langen Kante wenden · tatsächliche Größe / 100 % · Browser-Kopf- und Fußzeilen ausschalten. PDF speichern geht über den Druckdialog. Einmal quer halbieren, danach nochmals quer und längs halbieren: A6.</p>
+        <p id="loadStatus" role="status">Karten und Ortsverzeichnis werden geladen …</p>
+        <p class="muted">Die Vorschau lässt sich auf kleinen Bildschirmen horizontal verschieben. Die Karten sind feste, maßstäbliche Vektorkarten; Internet ist nach dem Speichern der PDF-Datei nicht erforderlich.</p>
+      </div>
+      <div class="sheet-scroll">
+        <section class="sheet front" id="front" aria-label="Vorderseite – Karten">
+          <div class="half overview-half">
+            <header class="sheet-header">
+              <div><span class="overline">TASCHENSTADTPLAN · 1 / 2</span><h2>EDINBURGH <span>19–21 FEB 2027</span></h2></div>
+              <div class="head-meta"><b>Dorstan House · H0</b><span>7 Priestfield Road · EH16 5HJ</span><span id="frontCount">72 Orte</span></div>
+            </header>
+            <div class="map-title"><b>Ü · Übersicht</b><span>ca. 1 : 16 850 · D1 und D2: Detailkarten</span></div>
+            <div class="map-frame overview" id="map-U"><img alt="Übersichtsplan Edinburgh" class="base-map"><svg class="map-overlay" xmlns="http://www.w3.org/2000/svg" aria-label="Nummerierte Ortsmarkierungen"></svg></div>
+            <div class="map-foot"><span>■ Haltestelle · gestrichelt: Fuß-/Radweg · ○ ungefähre Lage · ● benannter / exakter Punkt</span><span>Karte: Stand 20.12.2026</span></div>
+          </div>
+          <div class="half detail-half">
+            <div class="details">
+              <article><div class="map-title"><b>D1 · Old Town / New Town</b><span>ca. 1 : 10 000</span></div><div class="map-frame detail" id="map-D1"><img alt="Detailkarte Old Town und New Town" class="base-map"><svg class="map-overlay" xmlns="http://www.w3.org/2000/svg" aria-label="Nummerierte Ortsmarkierungen"></svg></div></article>
+              <article><div class="map-title"><b>D2 · Newington / Southside</b><span>ca. 1 : 11 200</span></div><div class="map-frame detail" id="map-D2"><img alt="Detailkarte Newington und Southside" class="base-map"><svg class="map-overlay" xmlns="http://www.w3.org/2000/svg" aria-label="Nummerierte Ortsmarkierungen"></svg></div></article>
+            </div>
+            <div class="map-foot attribution"><span>© OpenStreetMap-Mitwirkende · OpenMapTiles · OpenFreeMap · Daten ODbL · openstreetmap.org/copyright</span><span>Notruf 999 / 112 · NHS 24: 111</span></div>
+            <div class="front-legend" id="frontLegend"></div>
+          </div>
+        </section>
+        <section class="sheet back-sheet" id="back" aria-label="Rückseite – Ortsverzeichnis">
+          <header class="directory-header">
+            <div><span class="overline">TASCHENSTADTPLAN · 2 / 2</span><h2>ORTSVERZEICHNIS</h2></div>
+            <div><b id="backCount"></b><span>Ü = Übersicht · D1 / D2 = Detailkarten</span><span>○ Lage ungefähr · ! Öffnung prüfen</span></div>
+          </header>
+          <div class="directory-panels" id="directoryPanels"></div>
+          <footer class="directory-footer">
+            <img class="app-qr" src="print-maps/app-qr.svg" alt="QR-Code zur Online-App">
+            <div><b>H0 · Dorstan House</b> · 7 Priestfield Road, EH16 5HJ · Tel. +44 131 667 6721</div>
+            <div>Notruf 999 / 112 · NHS 24: 111 · Zeiten und Preise: Stand 25.12.2026, vor Reise prüfen.</div>
+            <div class="footer-line"><span>Online: mowlsint.github.io/edinburgh-trip-app/ · Kartenstand 20.12.2026</span><span id="printStamp">Persönliche Auswahl</span></div>
+          </footer>
+        </section>
+      </div>
+    </main>
+  </div>
+  <noscript>Bitte JavaScript aktivieren oder das Standard-PDF herunterladen.</noscript>
+</body>
+</html>

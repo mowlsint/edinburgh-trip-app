@@ -431,3 +431,5 @@ body.modal-open{
     min-height:40px;
   }
 }
+
+.print-guide-entry{margin:0 0 10px;display:flex;justify-content:flex-end}.print-guide-entry a{display:inline-flex;padding:10px 15px;border-radius:10px;font-weight:700;color:#fff;background:#285e59;text-decoration:none;box-shadow:0 1px 5px #0002}.print-guide-entry a:focus-visible{outline:3px solid #d6a64c;outline-offset:3px}

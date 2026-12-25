@@ -1,7 +1,7 @@
 # Handoff – Edinburgh Trip Navigator
 
 **Stand:** 25.12.2026  
-**App-Stand:** `v0.1.8`  
+**App-Stand:** `v0.1.9`  
 **Masterdaten:** `v1.3`  
 **Geplanter Reisezeitraum:** 18.–22.02.2027 (Edinburgh 19.–21.02.2027)  
 **Reiseform:** 2 Personen · Donnerstag–Montag · DFDS IJmuiden–Newcastle (18.02.) · Newcastle–IJmuiden (21.02.) · Weiterreise ab Newcastle noch abzustimmen · 2 Nächte Edinburgh  
@@ -12,6 +12,10 @@
 ## Update 25.12.2026 · v0.1.8 / Daten v1.3
 
 Alle 121 bisherigen POIs einzeln recherchiert, 39 neue POIs ergänzt, insgesamt 160. 147 Betreiber-/Behörden-/offizielle Tourismusquellen, 10 Verzeichnisse, 3 unklare Fälle (siehe `review_status`). Öffnungen sind keine Zusage für Februar 2027; `trip_availability` markiert besondere Prüfhinweise und Schließungen. Neue Schnellfilter: B&B → Innenstadt (16 POIs entlang Newington/Southside), Livemusik, freier Eintritt. Unterkunftsdialog erlaubt Entfernungssortierung ab Dorstan House (PLZ-Näherung, Luftlinie). Externe Navigation per Adresslinks bevorzugt; Kartenpunkte können PLZ-Zentroiden oder repräsentative Punkte sein. Quellenlinks und Reisehinweise stehen im Datensatz.
+
+## A3-Taschenstadtplan · v0.1.9
+
+Neue eigenständige Druckansicht `print-guide.html` mit `print-guide.js/css`, `data/print-guide.json`, drei lokalen Vektor-Karten, stabilen A–P Ortscodes, Planquadraten, maßstäblichen Balken und Auswahlliste. H0 = Dorstan House. Standard 72 Orte, maximal 80 sofern Layout passt. Layout zwei Seiten A3 hoch (6 mm Rand), beidseitig lange Kante, gefaltet auf A6. Quelle: OpenFreeMap/OpenMapTiles/OSM, Snapshot 20.12.2026, siehe print-maps/README.md. 7 Standardpunkte weiterhin ungefähre Lage (Hohlkreis/gestrichelter Rand); übrige print-only mit benannten Kartenpunkten oder früheren exakten Quellen abgeglichen. Der Kartenstand bzw. die geocodierten Positionen sind keine Vermessung. Standard-PDF aus Druckansicht reproduzieren.
 
 ## 1. Ziel des Projekts
 

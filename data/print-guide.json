@@ -1,0 +1,1628 @@
+{
+  "version": "1.0",
+  "source_date": "2026-12-20",
+  "source_url": "https://tiles.openfreemap.org/planet/20261220_080001_pt/{z}/{x}/{y}.pbf",
+  "source_attribution": "© OpenStreetMap contributors · OpenMapTiles · OpenFreeMap; Daten ODbL · openstreetmap.org/copyright",
+  "categories": [
+    {
+      "letter": "A",
+      "label": "Pubs",
+      "color": "#99532d"
+    },
+    {
+      "letter": "B",
+      "label": "Whisky / Destillerien",
+      "color": "#885e27"
+    },
+    {
+      "letter": "C",
+      "label": "Frühstück",
+      "color": "#ad592e"
+    },
+    {
+      "letter": "D",
+      "label": "Cafés",
+      "color": "#896444"
+    },
+    {
+      "letter": "E",
+      "label": "Essen",
+      "color": "#9f3f42"
+    },
+    {
+      "letter": "F",
+      "label": "Livemusik",
+      "color": "#78539b"
+    },
+    {
+      "letter": "G",
+      "label": "Museen",
+      "color": "#365b93"
+    },
+    {
+      "letter": "H",
+      "label": "Historische Bauten",
+      "color": "#62606b"
+    },
+    {
+      "letter": "I",
+      "label": "Kirchen",
+      "color": "#66527b"
+    },
+    {
+      "letter": "J",
+      "label": "Friedhöfe",
+      "color": "#4d6265"
+    },
+    {
+      "letter": "K",
+      "label": "Einkaufen",
+      "color": "#167675"
+    },
+    {
+      "letter": "L",
+      "label": "Whimsical",
+      "color": "#7c4c89"
+    },
+    {
+      "letter": "M",
+      "label": "Parks / Gärten",
+      "color": "#447649"
+    },
+    {
+      "letter": "N",
+      "label": "Natur / Wege",
+      "color": "#477948"
+    },
+    {
+      "letter": "O",
+      "label": "Aussicht",
+      "color": "#287a81"
+    },
+    {
+      "letter": "P",
+      "label": "Touren / Erlebnisse",
+      "color": "#536e8b"
+    }
+  ],
+  "maps": [
+    {
+      "id": "U",
+      "title": "Übersicht",
+      "width": 1060,
+      "height": 680,
+      "cols": 6,
+      "rows": 5,
+      "bounds": [
+        8045.294887198753,
+        5105.136003784199,
+        8048.799335023469,
+        5107.384140124583
+      ],
+      "scale_m": 500,
+      "scale_px": 110.41666666666667,
+      "meters_width": 4800,
+      "asset": "print-maps/U.svg"
+    },
+    {
+      "id": "D1",
+      "title": "Old Town / New Town",
+      "width": 530,
+      "height": 680,
+      "cols": 4,
+      "rows": 5,
+      "bounds": [
+        8046.295688374661,
+        5105.298892060999,
+        8047.325218292006,
+        5106.619798370044
+      ],
+      "scale_m": 200,
+      "scale_px": 75.177304964539,
+      "meters_width": 1410,
+      "asset": "print-maps/D1.svg"
+    },
+    {
+      "id": "D2",
+      "title": "Newington / Southside",
+      "width": 530,
+      "height": 680,
+      "cols": 4,
+      "rows": 5,
+      "bounds": [
+        8046.811760087252,
+        5106.007778955102,
+        8047.965128801636,
+        5107.48757277733
+      ],
+      "scale_m": 200,
+      "scale_px": 67.0886075949367,
+      "meters_width": 1580,
+      "asset": "print-maps/D2.svg"
+    }
+  ],
+  "registry": {
+    "the_bow_bar": "A1",
+    "the_jolly_judge": "A2",
+    "cloisters_bar": "A3",
+    "the_guildford_arms": "A4",
+    "cafe_royal": "A5",
+    "the_abbotsford_bar_restaurant": "A6",
+    "the_abbey": "C1",
+    "athletic_arms_diggers": "A7",
+    "whiski_bar_restaurant": "A8",
+    "canny_man_s": "A9",
+    "scotch_whisky_bar": "B1",
+    "the_piper_s_rest": "A10",
+    "the_royal_oak": "F1",
+    "tipsy_midgie_whisky_bar": "B2",
+    "the_last_drop": "A11",
+    "sandy_bell_s": "F2",
+    "the_milkman": "D1",
+    "lovecrumbs_west_port": "D2",
+    "fortitude_coffee_abbey_mount": "D3",
+    "the_original_mosque_kitchen_cafe": "E1",
+    "nile_valley_cafe": "E2",
+    "oink_victoria_street": "E3",
+    "snax_cafe_west_register_street": "C2",
+    "union_of_genius": "E4",
+    "mums_great_comfort_food": "C3",
+    "black_medicine_coffee_co": "D4",
+    "the_edinburgh_larder_blackfriars_street": "C4",
+    "bobby_s_sandwich_bar_and_coffee_house": "D5",
+    "guajira_caf_coffee": "D6",
+    "nourish": "D7",
+    "ting_thai_teviot_place": "E5",
+    "the_coffee_cave": "C5",
+    "makars_mash_bar": "E6",
+    "greyfriars_kirkyard": "J1",
+    "old_calton_burial_ground": "J2",
+    "warriston_cemetery": "J3",
+    "grange_cemetery": "J4",
+    "dean_cemetery": "J5",
+    "dalry_cemetery": "J6",
+    "new_calton_burial_ground": "J7",
+    "st_giles_cathedral": "I1",
+    "greyfriars_kirk": "I2",
+    "canongate_kirk": "I3",
+    "st_mary_s_episcopal_cathedral": "I4",
+    "duddingston_kirk": "I5",
+    "the_parish_church_of_st_cuthbert": "I6",
+    "chapel_of_saint_albert_the_great": "I7",
+    "rosslyn_chapel": "I8",
+    "edinburgh_castle": "H1",
+    "craigmillar_castle": "H2",
+    "lauriston_castle": "H3",
+    "st_anthony_s_chapel_ruins": "H4",
+    "museum_of_edinburgh": "G1",
+    "surgeons_hall_museum": "G2",
+    "the_writers_museum": "G3",
+    "the_people_s_story_museum": "G4",
+    "museum_of_childhood": "G5",
+    "museum_on_the_mound": "G6",
+    "the_anatomical_museum_university_of_edinburgh": "G7",
+    "dovecot_studios": "G8",
+    "the_red_door_gallery": "L1",
+    "scottish_design_exchange": "K1",
+    "the_leith_collective": "K2",
+    "paper_tiger": "K3",
+    "royal_mile_whiskies": "K4",
+    "cadenhead_s_whisky_shop": "K5",
+    "lackdhu_arts": "L2",
+    "thistle_co": "K6",
+    "dr_neil_s_garden": "M1",
+    "royal_botanic_garden_edinburgh": "M2",
+    "holyrood_park": "M3",
+    "the_meadows": "M4",
+    "inverleith_park": "M5",
+    "harrison_park_west": "M6",
+    "hermitage_of_braid": "N1",
+    "blackford_hill": "O1",
+    "corstorphine_hill": "N2",
+    "calton_hill": "O2",
+    "arthur_s_seat": "O3",
+    "water_of_leith_walkway": "N3",
+    "cramond_beach": "N4",
+    "cramond_island": "N5",
+    "roslin_glen_country_park": "N6",
+    "dalkeith_country_park": "N7",
+    "pentland_hills_regional_park": "N8",
+    "portobello_beach": "N9",
+    "duddingston_loch": "N10",
+    "princes_street_gardens": "M7",
+    "seven_hills_viewpoint_braid_hills": "O4",
+    "mercat_tours": "P1",
+    "city_of_the_dead_tours": "P2",
+    "the_cadies_witchery_tours": "P3",
+    "invisible_cities_edinburgh_tours": "P4",
+    "street_historians": "P5",
+    "holyrood_distillery": "B3",
+    "the_scotch_whisky_experience": "B4",
+    "the_edinburgh_gin_distillery_and_bar": "B5",
+    "black_moon_botanica_candlemaker": "L3",
+    "black_moon_botanica_thistle": "L4",
+    "portal_leith": "L5",
+    "the_wyrd_shop": "L6",
+    "wheel_of_fate": "L7",
+    "mr_woods_fossils": "L8",
+    "museum_magic_fortune_witchcraft": "L9",
+    "museum_context_victoria": "L10",
+    "the_witchery_by_castle": "L11",
+    "the_voodoo_rooms": "F3",
+    "panda_and_sons": "A12",
+    "dragonfly_cocktail_bar": "A13",
+    "maison_de_moggy": "D8",
+    "the_marshmallow_lady": "D9",
+    "witches_well": "L12",
+    "canongate_kirkyard": "J8",
+    "dean_village": "O5",
+    "victoria_street": "P6",
+    "edinburgh_dungeon": "L13",
+    "fabhatrix": "L14",
+    "typewronger_books": "L15",
+    "the_booking_office_wetherspoon": "C6",
+    "the_standing_order_wetherspoon": "C7",
+    "snax_cafe_buccleuch_street": "C8",
+    "the_jazz_bar": "F4",
+    "whistle_binkies": "F5",
+    "sheep_heid_inn": "A14",
+    "worlds_end_pub": "A15",
+    "national_museum_scotland": "G9",
+    "national_gallery_scotland": "G10",
+    "portrait_gallery_scotland": "G11",
+    "palace_holyroodhouse": "H5",
+    "camera_obscura": "P7",
+    "mary_kings_close": "P8",
+    "john_knox_house": "G12",
+    "st_bernards_well": "O6",
+    "royal_yacht_britannia": "G13",
+    "edinburgh_central_library": "P9",
+    "gladstones_land": "G14",
+    "marys_milk_bar": "D10",
+    "armstrongs_vintage": "L16",
+    "black_cat_pub": "B6",
+    "st_cecilias_hall": "G15",
+    "museum_scottish_fire_heritage": "G16",
+    "tron_kirk_market": "L17",
+    "city_art_centre": "G17",
+    "dunbars_close_garden": "M8",
+    "scott_monument": "O7",
+    "st_marys_catholic_cathedral": "I9",
+    "scottish_parliament": "P10",
+    "innocent_railway_tunnel": "N11",
+    "north_merchiston_cemetery": "J9",
+    "st_triduanas_chapel": "I10",
+    "nelson_monument": "O8",
+    "mosque_kitchen_nicolson": "E7",
+    "whiski_rooms": "B7",
+    "salisbury_arms": "A16",
+    "old_bell_inn": "A17",
+    "the_southern_bar": "A18",
+    "the_dog_house": "A19",
+    "greenmantle_rum_bar": "A20",
+    "la_casa_newington": "E8",
+    "newington_cafe": "C9"
+  },
+  "positions": {
+    "the_bow_bar": {
+      "lat": 55.9484249,
+      "lon": -3.1941354,
+      "quality": "osm_named_point",
+      "matched_name": "Bow Bar",
+      "shift_m": 0,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "the_jolly_judge": {
+      "lat": 55.9495212,
+      "lon": -3.1939477,
+      "quality": "osm_named_point",
+      "matched_name": "The Jolly Judge",
+      "shift_m": 15,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "cloisters_bar": {
+      "lat": 55.9432731,
+      "lon": -3.2018816,
+      "quality": "osm_named_point",
+      "matched_name": "Cloisters Bar",
+      "shift_m": 42,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "the_guildford_arms": {
+      "lat": 55.9536721,
+      "lon": -3.1901926,
+      "quality": "osm_named_point",
+      "matched_name": "Guildford Arms",
+      "shift_m": 42,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "cafe_royal": {
+      "lat": 55.9537952,
+      "lon": -3.1904823,
+      "quality": "osm_named_point",
+      "matched_name": "Cafe Royal",
+      "shift_m": 23,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "the_abbotsford_bar_restaurant": {
+      "lat": 55.9532696,
+      "lon": -3.1946504,
+      "quality": "osm_named_point",
+      "matched_name": "Abbotsford",
+      "shift_m": 19,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "the_abbey": {
+      "lat": 55.9395328,
+      "lon": -3.1795818,
+      "quality": "osm_named_point",
+      "matched_name": "The Abbey",
+      "shift_m": 13,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "athletic_arms_diggers": {
+      "lat": 55.938795,
+      "lon": -3.224105,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "whiski_bar_restaurant": {
+      "lat": 55.9504283,
+      "lon": -3.1865448,
+      "quality": "osm_named_point",
+      "matched_name": "Whiski",
+      "shift_m": 16,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "canny_man_s": {
+      "lat": 55.9275733,
+      "lon": -3.2091182,
+      "quality": "osm_named_point",
+      "matched_name": "The Canny Man's",
+      "shift_m": 11,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "scotch_whisky_bar": {
+      "lat": 55.952926,
+      "lon": -3.189589,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "the_piper_s_rest": {
+      "lat": 55.9497765,
+      "lon": -3.1880897,
+      "quality": "osm_named_point",
+      "matched_name": "The Piper's Rest",
+      "shift_m": 18,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "the_royal_oak": {
+      "lat": 55.9480674,
+      "lon": -3.1861961,
+      "quality": "osm_named_point",
+      "matched_name": "The Royal Oak",
+      "shift_m": 57,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "tipsy_midgie_whisky_bar": {
+      "lat": 55.9434563,
+      "lon": -3.1782031,
+      "quality": "osm_named_point",
+      "matched_name": "Tipsy Midgie",
+      "shift_m": 5,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "the_last_drop": {
+      "lat": 55.9478361,
+      "lon": -3.1953478,
+      "quality": "osm_named_point",
+      "matched_name": "The Last Drop",
+      "shift_m": 12,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "sandy_bell_s": {
+      "lat": 55.9460819,
+      "lon": -3.1912869,
+      "quality": "osm_named_point",
+      "matched_name": "Sandy Bell's",
+      "shift_m": 20,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "the_milkman": {
+      "lat": 55.9507046,
+      "lon": -3.19089,
+      "quality": "osm_named_point",
+      "matched_name": "The Milkman",
+      "shift_m": 38,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "lovecrumbs_west_port": {
+      "lat": 55.946061,
+      "lon": -3.20166,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "fortitude_coffee_abbey_mount": {
+      "lat": 55.9561708,
+      "lon": -3.1718516,
+      "quality": "osm_named_point",
+      "matched_name": "Fortitude Coffee",
+      "shift_m": 13,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "the_original_mosque_kitchen_cafe": {
+      "lat": 55.94527,
+      "lon": -3.186426,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "nile_valley_cafe": {
+      "lat": 55.9446069,
+      "lon": -3.1860137,
+      "quality": "osm_named_point",
+      "matched_name": "The Nile Valley",
+      "shift_m": 7,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "oink_victoria_street": {
+      "lat": 55.9485901,
+      "lon": -3.1942481,
+      "quality": "osm_named_point",
+      "matched_name": "Oink",
+      "shift_m": 4,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "snax_cafe_west_register_street": {
+      "lat": 55.9536721,
+      "lon": -3.1905895,
+      "quality": "osm_named_point",
+      "matched_name": "Snax Cafe",
+      "shift_m": 19,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "union_of_genius": {
+      "lat": 55.9459647,
+      "lon": -3.1908363,
+      "quality": "osm_named_point",
+      "matched_name": "Union Of Genius",
+      "shift_m": 17,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "mums_great_comfort_food": {
+      "lat": 55.9460188,
+      "lon": -3.1908256,
+      "quality": "osm_named_point",
+      "matched_name": "Mum's",
+      "shift_m": 23,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "black_medicine_coffee_co": {
+      "lat": 55.9471362,
+      "lon": -3.1857938,
+      "quality": "osm_named_point",
+      "matched_name": "Black Medicine Coffee Co",
+      "shift_m": 39,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "the_edinburgh_larder_blackfriars_street": {
+      "lat": 55.9500979,
+      "lon": -3.1860137,
+      "quality": "osm_named_point",
+      "matched_name": "Edinburgh Larder",
+      "shift_m": 55,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "bobby_s_sandwich_bar_and_coffee_house": {
+      "lat": 55.946655,
+      "lon": -3.191383,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "guajira_caf_coffee": {
+      "lat": 55.950209,
+      "lon": -3.1836855,
+      "quality": "osm_named_point",
+      "matched_name": "Guajira",
+      "shift_m": 18,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "nourish": {
+      "lat": 55.9577173,
+      "lon": -3.1884867,
+      "quality": "osm_named_point",
+      "matched_name": "Nourish",
+      "shift_m": 18,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "ting_thai_teviot_place": {
+      "lat": 55.9456763,
+      "lon": -3.1900531,
+      "quality": "osm_named_point",
+      "matched_name": "Ting Thai Caravan",
+      "shift_m": 16,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "the_coffee_cave": {
+      "lat": 55.9428796,
+      "lon": -3.2111728,
+      "quality": "osm_named_point",
+      "matched_name": "The Coffee Cave",
+      "shift_m": 5,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "makars_mash_bar": {
+      "lat": 55.9499237,
+      "lon": -3.1931055,
+      "quality": "osm_named_point",
+      "matched_name": "Makars Gourmet Mash Bar Company",
+      "shift_m": 4,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "greyfriars_kirkyard": {
+      "lat": 55.9468268,
+      "lon": -3.1928962,
+      "quality": "osm_named_point",
+      "matched_name": "Greyfriars Kirkyard",
+      "shift_m": 96,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "old_calton_burial_ground": {
+      "lat": 55.9540385,
+      "lon": -3.1860888,
+      "quality": "osm_named_point",
+      "matched_name": "Old Calton Burial Ground",
+      "shift_m": 20,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "warriston_cemetery": {
+      "lat": 55.970356,
+      "lon": -3.199065,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "grange_cemetery": {
+      "lat": 55.9341995,
+      "lon": -3.1907451,
+      "quality": "osm_named_point",
+      "matched_name": "Grange Cemetery",
+      "shift_m": 136,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "dean_cemetery": {
+      "lat": 55.95345,
+      "lon": -3.220579,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "dalry_cemetery": {
+      "lat": 55.9399594,
+      "lon": -3.2239026,
+      "quality": "osm_named_point",
+      "matched_name": "Dalry Cemetery",
+      "shift_m": 71,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "new_calton_burial_ground": {
+      "lat": 55.953703,
+      "lon": -3.180294,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "st_giles_cathedral": {
+      "lat": 55.9494852,
+      "lon": -3.1908739,
+      "quality": "osm_named_point",
+      "matched_name": "St Giles' Cathedral",
+      "shift_m": 11,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "greyfriars_kirk": {
+      "lat": 55.9466376,
+      "lon": -3.1922686,
+      "quality": "osm_named_point",
+      "matched_name": "Greyfriars Kirk",
+      "shift_m": 55,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "canongate_kirk": {
+      "lat": 55.9518189,
+      "lon": -3.1796408,
+      "quality": "osm_named_point",
+      "matched_name": "Canongate Kirk",
+      "shift_m": 80,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "st_mary_s_episcopal_cathedral": {
+      "lat": 55.9486111,
+      "lon": -3.2161456,
+      "quality": "osm_named_point",
+      "matched_name": "St Mary's Episcopal Cathedral",
+      "shift_m": 11,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "duddingston_kirk": {
+      "lat": 55.9411942,
+      "lon": -3.1490421,
+      "quality": "osm_named_point",
+      "matched_name": "Duddingston Kirk",
+      "shift_m": 47,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "the_parish_church_of_st_cuthbert": {
+      "lat": 55.9496354,
+      "lon": -3.2050574,
+      "quality": "osm_named_point",
+      "matched_name": "The Parish Church of St Cuthbert",
+      "shift_m": 87,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "chapel_of_saint_albert_the_great": {
+      "lat": 55.943326,
+      "lon": -3.190481,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "rosslyn_chapel": {
+      "lat": 55.856147,
+      "lon": -3.159088,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "edinburgh_castle": {
+      "lat": 55.9486922,
+      "lon": -3.2004333,
+      "quality": "osm_named_point",
+      "matched_name": "Edinburgh Castle",
+      "shift_m": 72,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "craigmillar_castle": {
+      "lat": 55.93051,
+      "lon": -3.140326,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "lauriston_castle": {
+      "lat": 55.968863,
+      "lon": -3.278776,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "st_anthony_s_chapel_ruins": {
+      "lat": 55.9509449,
+      "lon": -3.1614286,
+      "quality": "osm_named_point",
+      "matched_name": "St Anthony's Chapel",
+      "shift_m": 440,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "museum_of_edinburgh": {
+      "lat": 55.9512092,
+      "lon": -3.1795013,
+      "quality": "osm_named_point",
+      "matched_name": "Museum of Edinburgh",
+      "shift_m": 45,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "surgeons_hall_museum": {
+      "lat": 55.9467668,
+      "lon": -3.184678,
+      "quality": "osm_named_point",
+      "matched_name": "Surgeons' Hall Museums",
+      "shift_m": 18,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "the_writers_museum": {
+      "lat": 55.9496894,
+      "lon": -3.1937438,
+      "quality": "osm_named_point",
+      "matched_name": "Writers' Museum",
+      "shift_m": 25,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "the_people_s_story_museum": {
+      "lat": 55.9514796,
+      "lon": -3.1799465,
+      "quality": "osm_named_point",
+      "matched_name": "The People's Story Museum",
+      "shift_m": 46,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "museum_of_childhood": {
+      "lat": 55.9503292,
+      "lon": -3.1855094,
+      "quality": "osm_named_point",
+      "matched_name": "Museum of Childhood",
+      "shift_m": 33,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "museum_on_the_mound": {
+      "lat": 55.950188,
+      "lon": -3.1932449,
+      "quality": "osm_named_point",
+      "matched_name": "Museum on the Mound",
+      "shift_m": 21,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "the_anatomical_museum_university_of_edinburgh": {
+      "lat": 55.9448532,
+      "lon": -3.1901067,
+      "quality": "osm_named_point",
+      "matched_name": "Anatomical Museum",
+      "shift_m": 51,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "dovecot_studios": {
+      "lat": 55.9481245,
+      "lon": -3.1850642,
+      "quality": "osm_named_point",
+      "matched_name": "Dovecot Studios",
+      "shift_m": 14,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "the_red_door_gallery": {
+      "lat": 55.948506,
+      "lon": -3.1945056,
+      "quality": "osm_named_point",
+      "matched_name": "The Red Door Gallery",
+      "shift_m": 22,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "scottish_design_exchange": {
+      "lat": 55.9525037,
+      "lon": -3.204596,
+      "quality": "osm_named_point",
+      "matched_name": "Scottish Design Exchange",
+      "shift_m": 43,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "the_leith_collective": {
+      "lat": 55.980053,
+      "lon": -3.17967,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "paper_tiger": {
+      "lat": 55.949335,
+      "lon": -3.2110441,
+      "quality": "osm_named_point",
+      "matched_name": "Paper Tiger",
+      "shift_m": 9,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "royal_mile_whiskies": {
+      "lat": 55.9497165,
+      "lon": -3.1917161,
+      "quality": "osm_named_point",
+      "matched_name": "Royal Mile Whiskies",
+      "shift_m": 18,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "cadenhead_s_whisky_shop": {
+      "lat": 55.9511822,
+      "lon": -3.180365,
+      "quality": "osm_named_point",
+      "matched_name": "Cadenhead's Whisky Shop",
+      "shift_m": 7,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "lackdhu_arts": {
+      "lat": 55.947127,
+      "lon": -3.191861,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "thistle_co": {
+      "lat": 55.9504854,
+      "lon": -3.2068115,
+      "quality": "osm_named_point",
+      "matched_name": "Thistle & Co",
+      "shift_m": 13,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "dr_neil_s_garden": {
+      "lat": 55.9409028,
+      "lon": -3.1491977,
+      "quality": "osm_named_point",
+      "matched_name": "Dr Neil's Garden",
+      "shift_m": 132,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "royal_botanic_garden_edinburgh": {
+      "lat": 55.964266,
+      "lon": -3.212126,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "holyrood_park": {
+      "lat": 55.9456403,
+      "lon": -3.1637996,
+      "quality": "osm_named_point",
+      "matched_name": "Holyrood Park",
+      "shift_m": 933,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "the_meadows": {
+      "lat": 55.9423418,
+      "lon": -3.194291,
+      "quality": "osm_named_point",
+      "matched_name": "The Meadows",
+      "shift_m": 741,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "inverleith_park": {
+      "lat": 55.962914,
+      "lon": -3.21258,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "harrison_park_west": {
+      "lat": 55.9338359,
+      "lon": -3.2265043,
+      "quality": "osm_named_point",
+      "matched_name": "Harrison Park West",
+      "shift_m": 136,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "hermitage_of_braid": {
+      "lat": 55.919503,
+      "lon": -3.210071,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "blackford_hill": {
+      "lat": 55.9230559,
+      "lon": -3.1946826,
+      "quality": "osm_named_point",
+      "matched_name": "Blackford Hill",
+      "shift_m": 358,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "corstorphine_hill": {
+      "lat": 55.949767,
+      "lon": -3.284119,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "calton_hill": {
+      "lat": 55.9552548,
+      "lon": -3.1828004,
+      "quality": "osm_named_point",
+      "matched_name": "Calton Hill",
+      "shift_m": 190,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "arthur_s_seat": {
+      "lat": 55.9440692,
+      "lon": -3.1616056,
+      "quality": "osm_named_point",
+      "matched_name": "Arthur's Seat",
+      "shift_m": 757,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "water_of_leith_walkway": {
+      "lat": 55.95174,
+      "lon": -3.21801,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "cramond_beach": {
+      "lat": 55.979671,
+      "lon": -3.30064,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "cramond_island": {
+      "lat": 55.979671,
+      "lon": -3.30064,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "roslin_glen_country_park": {
+      "lat": 55.851649,
+      "lon": -3.16528,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "dalkeith_country_park": {
+      "lat": 55.90139,
+      "lon": -3.061276,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "pentland_hills_regional_park": {
+      "lat": 55.87333660876521,
+      "lon": -3.3109188079833984,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "portobello_beach": {
+      "lat": 55.951845,
+      "lon": -3.103432,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "duddingston_loch": {
+      "lat": 55.9397971,
+      "lon": -3.1504583,
+      "quality": "osm_named_point",
+      "matched_name": "Duddingston Loch",
+      "shift_m": 274,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "princes_street_gardens": {
+      "lat": 55.9496894,
+      "lon": -3.1990278,
+      "quality": "osm_named_point",
+      "matched_name": "West Princes Street Gardens",
+      "shift_m": 223,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "seven_hills_viewpoint_braid_hills": {
+      "lat": 55.917951,
+      "lon": -3.197398,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "mercat_tours": {
+      "lat": 55.949098,
+      "lon": -3.187758,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "city_of_the_dead_tours": {
+      "lat": 55.947127,
+      "lon": -3.191861,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "the_cadies_witchery_tours": {
+      "lat": 55.9483798,
+      "lon": -3.1943017,
+      "quality": "osm_named_point",
+      "matched_name": "The Cadies and Witchery Tours",
+      "shift_m": 18,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "invisible_cities_edinburgh_tours": {
+      "lat": 55.947832,
+      "lon": -3.195535,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "street_historians": {
+      "lat": 55.949729,
+      "lon": -3.189411,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "holyrood_distillery": {
+      "lat": 55.9430358,
+      "lon": -3.1776291,
+      "quality": "osm_named_point",
+      "matched_name": "Holyrood Distillery",
+      "shift_m": 27,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "the_scotch_whisky_experience": {
+      "lat": 55.9487433,
+      "lon": -3.1958735,
+      "quality": "osm_named_point",
+      "matched_name": "The Scotch Whisky Experience",
+      "shift_m": 8,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "the_edinburgh_gin_distillery_and_bar": {
+      "lat": 55.9513444,
+      "lon": -3.1845707,
+      "quality": "osm_named_point",
+      "matched_name": "Edinburgh Gin",
+      "shift_m": 7,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "black_moon_botanica_candlemaker": {
+      "lat": 55.947122,
+      "lon": -3.191863,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "black_moon_botanica_thistle": {
+      "lat": 55.9541045,
+      "lon": -3.19906,
+      "quality": "osm_named_point",
+      "matched_name": "Black Moon Botanica",
+      "shift_m": 30,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "portal_leith": {
+      "lat": 55.9760855,
+      "lon": -3.1693625,
+      "quality": "osm_named_point",
+      "matched_name": "Portal Leith",
+      "shift_m": 10,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "the_wyrd_shop": {
+      "lat": 55.951465,
+      "lon": -3.178943,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "wheel_of_fate": {
+      "lat": 55.960366,
+      "lon": -3.182547,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "mr_woods_fossils": {
+      "lat": 55.947705,
+      "lon": -3.193818,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "museum_magic_fortune_witchcraft": {
+      "lat": 55.9506746,
+      "lon": -3.1858259,
+      "quality": "osm_named_point",
+      "matched_name": "Museum of Magic, Fortune-Telling and Witchcraft",
+      "shift_m": 3,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "museum_context_victoria": {
+      "lat": 55.948622,
+      "lon": -3.194229,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "the_witchery_by_castle": {
+      "lat": 55.9488063,
+      "lon": -3.1956267,
+      "quality": "osm_named_point",
+      "matched_name": "The Witchery",
+      "shift_m": 2,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "the_voodoo_rooms": {
+      "lat": 55.9537321,
+      "lon": -3.1905895,
+      "quality": "osm_named_point",
+      "matched_name": "Voodoo Rooms",
+      "shift_m": 16,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "panda_and_sons": {
+      "lat": 55.9532065,
+      "lon": -3.2069725,
+      "quality": "osm_named_point",
+      "matched_name": "Panda & Sons",
+      "shift_m": 13,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "dragonfly_cocktail_bar": {
+      "lat": 55.9463733,
+      "lon": -3.1994784,
+      "quality": "osm_named_point",
+      "matched_name": "Dragonfly",
+      "shift_m": 30,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "maison_de_moggy": {
+      "lat": 55.9467427,
+      "lon": -3.1983089,
+      "quality": "osm_named_point",
+      "matched_name": "Maison de Moggy",
+      "shift_m": 12,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "the_marshmallow_lady": {
+      "lat": 55.9623597,
+      "lon": -3.1961471,
+      "quality": "osm_named_point",
+      "matched_name": "Marshmallow Lady",
+      "shift_m": 7,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "witches_well": {
+      "lat": 55.948986,
+      "lon": -3.19565,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "canongate_kirkyard": {
+      "lat": 55.9521643,
+      "lon": -3.1798017,
+      "quality": "osm_named_point",
+      "matched_name": "Canongate Kirkyard",
+      "shift_m": 103,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "dean_village": {
+      "lat": 55.9521193,
+      "lon": -3.2176584,
+      "quality": "osm_named_point",
+      "matched_name": "Dean Village",
+      "shift_m": 38,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "victoria_street": {
+      "lat": 55.948482,
+      "lon": -3.193905,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "edinburgh_dungeon": {
+      "lat": 55.9510771,
+      "lon": -3.1908792,
+      "quality": "osm_named_point",
+      "matched_name": "The Edinburgh Dungeon",
+      "shift_m": 58,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "fabhatrix": {
+      "lat": 55.947705,
+      "lon": -3.193818,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "typewronger_books": {
+      "lat": 55.9397911,
+      "lon": -3.2046926,
+      "quality": "osm_named_point",
+      "matched_name": "Typewronger Books",
+      "shift_m": 30,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "the_booking_office_wetherspoon": {
+      "lat": 55.9517379,
+      "lon": -3.1913996,
+      "quality": "osm_named_point",
+      "matched_name": "Booking Office",
+      "shift_m": 99,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "the_standing_order_wetherspoon": {
+      "lat": 55.9529182,
+      "lon": -3.1995749,
+      "quality": "osm_named_point",
+      "matched_name": "The Standing Order",
+      "shift_m": 28,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "snax_cafe_buccleuch_street": {
+      "lat": 55.9414015,
+      "lon": -3.1836426,
+      "quality": "osm_named_point",
+      "matched_name": "Snax Cafe",
+      "shift_m": 4,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "the_jazz_bar": {
+      "lat": 55.9481215,
+      "lon": -3.1869525,
+      "quality": "osm_named_point",
+      "matched_name": "The Jazz Bar",
+      "shift_m": 12,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "whistle_binkies": {
+      "lat": 55.9499357,
+      "lon": -3.1872636,
+      "quality": "osm_named_point",
+      "matched_name": "Whistle Binkies",
+      "shift_m": 120,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "sheep_heid_inn": {
+      "lat": 55.9419783,
+      "lon": -3.1485432,
+      "quality": "osm_named_point",
+      "matched_name": "Sheep Heid Inn",
+      "shift_m": 4,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "worlds_end_pub": {
+      "lat": 55.9505094,
+      "lon": -3.1843293,
+      "quality": "osm_named_point",
+      "matched_name": "The World's End",
+      "shift_m": 115,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "national_museum_scotland": {
+      "lat": 55.9470702,
+      "lon": -3.1893343,
+      "quality": "osm_named_point",
+      "matched_name": "National Museum of Scotland",
+      "shift_m": 12,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "national_gallery_scotland": {
+      "lat": 55.9508849,
+      "lon": -3.1956106,
+      "quality": "osm_named_point",
+      "matched_name": "National Gallery",
+      "shift_m": 4,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "portrait_gallery_scotland": {
+      "lat": 55.95548,
+      "lon": -3.1936044,
+      "quality": "osm_named_point",
+      "matched_name": "Scottish National Portrait Gallery",
+      "shift_m": 4,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "palace_holyroodhouse": {
+      "lat": 55.952696,
+      "lon": -3.1716156,
+      "quality": "osm_named_point",
+      "matched_name": "Palace of Holyroodhouse",
+      "shift_m": 29,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "camera_obscura": {
+      "lat": 55.9490286,
+      "lon": -3.1956053,
+      "quality": "osm_named_point",
+      "matched_name": "Camera Obscura & World of Illusions",
+      "shift_m": 0,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "mary_kings_close": {
+      "lat": 55.9499597,
+      "lon": -3.1904447,
+      "quality": "osm_named_point",
+      "matched_name": "The Real Mary King's Close",
+      "shift_m": 0,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "john_knox_house": {
+      "lat": 55.9506506,
+      "lon": -3.1850964,
+      "quality": "osm_named_point",
+      "matched_name": "John Knox House",
+      "shift_m": 23,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "st_bernards_well": {
+      "lat": 55.9552758,
+      "lon": -3.2114786,
+      "quality": "osm_named_point",
+      "matched_name": "St Bernard's Well",
+      "shift_m": 3,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "royal_yacht_britannia": {
+      "lat": 55.978821877347,
+      "lon": -3.1793583644561,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "edinburgh_central_library": {
+      "lat": 55.9482987,
+      "lon": -3.1925368,
+      "quality": "osm_named_point",
+      "matched_name": "Central Library",
+      "shift_m": 17,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "gladstones_land": {
+      "lat": 55.9494281,
+      "lon": -3.1936848,
+      "quality": "osm_named_point",
+      "matched_name": "Gladstone's Land",
+      "shift_m": 3,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "marys_milk_bar": {
+      "lat": 55.9468358,
+      "lon": -3.1973916,
+      "quality": "osm_named_point",
+      "matched_name": "Mary's Milk Bar",
+      "shift_m": 4,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "armstrongs_vintage": {
+      "lat": 55.9476919,
+      "lon": -3.1943393,
+      "quality": "osm_named_point",
+      "matched_name": "W. Armstrong & Son",
+      "shift_m": 25,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "black_cat_pub": {
+      "lat": 55.9515606,
+      "lon": -3.2036519,
+      "quality": "osm_named_point",
+      "matched_name": "The Black Cat",
+      "shift_m": 0,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "st_cecilias_hall": {
+      "lat": 55.9489836,
+      "lon": -3.1863999,
+      "quality": "osm_named_point",
+      "matched_name": "St Cecilia's Hall",
+      "shift_m": 11,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "museum_scottish_fire_heritage": {
+      "lat": 55.963783,
+      "lon": -3.1838357,
+      "quality": "osm_named_point",
+      "matched_name": "Museum of Scottish Fire Heritage",
+      "shift_m": 14,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "tron_kirk_market": {
+      "lat": 55.9499838,
+      "lon": -3.1877357,
+      "quality": "osm_named_point",
+      "matched_name": "Tron Kirk Market",
+      "shift_m": 3,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "city_art_centre": {
+      "lat": 55.951011,
+      "lon": -3.1892163,
+      "quality": "osm_named_point",
+      "matched_name": "City Art Centre",
+      "shift_m": 2,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "dunbars_close_garden": {
+      "lat": 55.9521403,
+      "lon": -3.1789273,
+      "quality": "osm_named_point",
+      "matched_name": "Dunbar's Close Garden",
+      "shift_m": 2,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "scott_monument": {
+      "lat": 55.9523596,
+      "lon": -3.1932557,
+      "quality": "osm_named_point",
+      "matched_name": "Scott Monument",
+      "shift_m": 9,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "st_marys_catholic_cathedral": {
+      "lat": 55.9560146,
+      "lon": -3.187902,
+      "quality": "osm_named_point",
+      "matched_name": "St Mary's Metropolitan Cathedral (RC)",
+      "shift_m": 22,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "scottish_parliament": {
+      "lat": 55.9522514,
+      "lon": -3.174507,
+      "quality": "osm_named_point",
+      "matched_name": "The Scottish Parliament",
+      "shift_m": 18,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "innocent_railway_tunnel": {
+      "lat": 55.941493,
+      "lon": -3.172043,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "north_merchiston_cemetery": {
+      "lat": 55.9369038,
+      "lon": -3.2290632,
+      "quality": "osm_named_point",
+      "matched_name": "North Merchiston Cemetery",
+      "shift_m": 162,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "st_triduanas_chapel": {
+      "lat": 55.9579,
+      "lon": -3.1494,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "nelson_monument": {
+      "lat": 55.9543568,
+      "lon": -3.1825805,
+      "quality": "osm_named_point",
+      "matched_name": "Nelson Monument",
+      "shift_m": 6,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "mosque_kitchen_nicolson": {
+      "lat": 55.9458235,
+      "lon": -3.1851232,
+      "quality": "osm_named_point",
+      "matched_name": "The Mosque Kitchen",
+      "shift_m": 21,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "whiski_rooms": {
+      "lat": 55.9498937,
+      "lon": -3.1935775,
+      "quality": "osm_named_point",
+      "matched_name": "Whiski Rooms",
+      "shift_m": 27,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "salisbury_arms": {
+      "lat": 55.9382378,
+      "lon": -3.1740081,
+      "quality": "osm_named_point",
+      "matched_name": "The Salisbury Arms",
+      "shift_m": 62,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "old_bell_inn": {
+      "lat": 55.9349357,
+      "lon": -3.179056,
+      "quality": "osm_named_point",
+      "matched_name": "Old Bell Inn",
+      "shift_m": 91,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "the_southern_bar": {
+      "lat": 55.9404671,
+      "lon": -3.180896,
+      "quality": "osm_named_point",
+      "matched_name": "The Southern",
+      "shift_m": 11,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "the_dog_house": {
+      "lat": 55.942694,
+      "lon": -3.182409,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    },
+    "greenmantle_rum_bar": {
+      "lat": 55.943901,
+      "lon": -3.1837392,
+      "quality": "osm_named_point",
+      "matched_name": "Greenmantle",
+      "shift_m": 35,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "la_casa_newington": {
+      "lat": 55.938998,
+      "lon": -3.1791902,
+      "quality": "osm_named_point",
+      "matched_name": "La Casa",
+      "shift_m": 36,
+      "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+    },
+    "newington_cafe": {
+      "lat": 55.939652,
+      "lon": -3.179576,
+      "quality": "approximate",
+      "source": "POI-Master",
+      "matched_name": null
+    }
+  },
+  "hotel": {
+    "lat": 55.9357951,
+    "lon": -3.1673133,
+    "quality": "osm_named_point",
+    "matched_name": "Dorstan Hotel",
+    "shift_m": 28,
+    "source": "OpenFreeMap / OpenMapTiles / OpenStreetMap, 2026-12-20"
+  },
+  "default_ids": [
+    "the_bow_bar",
+    "the_jolly_judge",
+    "the_guildford_arms",
+    "cafe_royal",
+    "worlds_end_pub",
+    "salisbury_arms",
+    "old_bell_inn",
+    "the_southern_bar",
+    "the_dog_house",
+    "greenmantle_rum_bar",
+    "sheep_heid_inn",
+    "tipsy_midgie_whisky_bar",
+    "black_cat_pub",
+    "whiski_rooms",
+    "holyrood_distillery",
+    "the_scotch_whisky_experience",
+    "the_abbey",
+    "the_booking_office_wetherspoon",
+    "the_standing_order_wetherspoon",
+    "snax_cafe_west_register_street",
+    "snax_cafe_buccleuch_street",
+    "the_edinburgh_larder_blackfriars_street",
+    "mums_great_comfort_food",
+    "newington_cafe",
+    "black_medicine_coffee_co",
+    "the_milkman",
+    "the_original_mosque_kitchen_cafe",
+    "mosque_kitchen_nicolson",
+    "nile_valley_cafe",
+    "la_casa_newington",
+    "oink_victoria_street",
+    "makars_mash_bar",
+    "the_jazz_bar",
+    "whistle_binkies",
+    "sandy_bell_s",
+    "the_royal_oak",
+    "national_museum_scotland",
+    "national_gallery_scotland",
+    "portrait_gallery_scotland",
+    "museum_of_edinburgh",
+    "st_cecilias_hall",
+    "the_writers_museum",
+    "museum_on_the_mound",
+    "surgeons_hall_museum",
+    "edinburgh_castle",
+    "palace_holyroodhouse",
+    "st_giles_cathedral",
+    "greyfriars_kirk",
+    "canongate_kirk",
+    "greyfriars_kirkyard",
+    "old_calton_burial_ground",
+    "cadenhead_s_whisky_shop",
+    "royal_mile_whiskies",
+    "armstrongs_vintage",
+    "black_moon_botanica_thistle",
+    "museum_magic_fortune_witchcraft",
+    "museum_context_victoria",
+    "the_wyrd_shop",
+    "princes_street_gardens",
+    "the_meadows",
+    "dunbars_close_garden",
+    "holyrood_park",
+    "innocent_railway_tunnel",
+    "calton_hill",
+    "arthur_s_seat",
+    "scott_monument",
+    "dean_village",
+    "st_bernards_well",
+    "mary_kings_close",
+    "camera_obscura",
+    "scottish_parliament",
+    "victoria_street"
+  ],
+  "max_selection": 80
+}

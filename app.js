@@ -138,16 +138,16 @@ function safe(v,fallback="–"){ return (v===null || v===undefined || v==="") ? 
 
 async function loadData(){
   const [m,e,t] = await Promise.all([
-    fetch("data/edinburgh_master_v1_2.json?v=0.1.8").then(r=>r.json()),
-    fetch("data/emergency_contacts.json?v=0.1.8").then(r=>r.json()),
-    fetch("data/transit.json?v=0.1.8").then(r=>r.json())
+    fetch("data/edinburgh_master_v1_2.json?v=0.1.9").then(r=>r.json()),
+    fetch("data/emergency_contacts.json?v=0.1.9").then(r=>r.json()),
+    fetch("data/transit.json?v=0.1.9").then(r=>r.json())
   ]);
   master=m; emergency=e; transit=t; pois=m.pois || [];
   buildCategoryButtons();
   buildEmergency();
   buildTransit();
   applyFilters();
-  document.getElementById("statusText").textContent = "Datenstand v1.3 · App v0.1.8";
+  document.getElementById("statusText").textContent = "Datenstand v1.3 · App v0.1.9";
   setTimeout(() => map.invalidateSize({pan:false}), 80);
   setTimeout(() => map.invalidateSize({pan:false}), 500);
 }

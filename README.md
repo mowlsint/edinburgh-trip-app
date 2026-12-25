@@ -1,6 +1,6 @@
 # Edinburgh Trip App – Datenbasis
 
-Statische HTML-App zur geplanten Edinburgh-Reise 19.–21.02.2027 (Gesamtreise 18.–22.02.2027). App v0.1.8 · Dorstan House als Unterkunftsoption · Schnellfilter für Frühstück, B&B → Innenstadt, Livemusik und freien Eintritt.
+Statische HTML-App zur geplanten Edinburgh-Reise 19.–21.02.2027 (Gesamtreise 18.–22.02.2027). App v0.1.9 · Dorstan House als Unterkunftsoption · Schnellfilter für Frühstück, B&B → Innenstadt, Livemusik und freien Eintritt.
 
 ## Inhalt
 
@@ -24,3 +24,7 @@ der Unterkunft können im Repository liegen.
 
 Alle 121 bisherigen POIs wurden am 25.12.2026 überprüft und 39 neue ergänzt. Öffnungszeiten sind Quellen-Snapshots, unklare oder reisespezifisch eingeschränkte Öffnungen sind markiert und müssen kurz vor der Reise 2027
 nochmals geprüft werden. Crowd-Werte im POI-Datensatz sind Planungsprognosen, keine Live-Daten.
+
+## Taschenstadtplan (A3)
+
+[print-guide.html](print-guide.html) bietet eine feste zweitseitige A3-Hochformat-Druckansicht: Übersicht plus zwei Detailkarten, stabile Kategorienkennungen, Planquadrate, Nordpfeile und Maßstabsleisten. Standard 72 Orte; individuell bis 80 auswählbar (abhängig von Textlänge). PDF über Druckdialog oder Standard-PDF. Kartengrundlage liegt als lokale Vektorkarte unter `print-maps/`; Quellen, Rebuild und Lizenz siehe dort. Deckung: Zentrum bis Newington, keine Fernziele. Positionen und Öffnungszeiten bleiben vor Ort zu prüfen.
